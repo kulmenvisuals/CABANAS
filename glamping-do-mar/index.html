@@ -1,0 +1,1624 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glamping do Mar · Propuesta de Kulmen Visuals</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Propuesta de contenido visual de Kulmen Visuals para Glamping do Mar, Baiona.">
+<meta property="og:title" content="Glamping do Mar · Propuesta de Kulmen Visuals">
+<meta property="og:description" content="Ya tenéis el lugar y la audiencia. Ahora, una imagen que sea vuestra.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#09090b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090b'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='38' font-weight='700' fill='%23f59715' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* Sistema Kulmen — extraído de kulmenvisuals.com */
+    --negro: #09090b;        /* fondo base, zinc-950 */
+    --carbon: #131316;       /* superficie elevada */
+    --carbon-2: #18181b;     /* superficie alternativa */
+    --brasa: #180c02;        /* negro-ámbar profundo (panel de oferta) */
+    --ambar: #f59715;        /* acento primario */
+    --ambar-claro: #f7ab3d;  /* hover / degradado */
+    --dolor: #e2543f;        /* acento de dolor/riesgo — solo diagnóstico */
+    --dolor-soft: rgba(226,84,63,.12);
+    --hueso: #fafafa;        /* titulares */
+    --niebla: #a1a1aa;       /* cuerpo de texto */
+    --niebla-2: #86868f;     /* texto secundario */
+    --linea: rgba(250,250,250,.08);
+    --linea-fuerte: rgba(250,250,250,.14);
+    --r-md: 16px;
+    --r-lg: 24px;
+    --ease: cubic-bezier(.16,1,.3,1);
+    --grotesk: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+    --mono: 'Space Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; overflow-x: clip; }
+  body {
+    font-family: var(--grotesk);
+    background: var(--negro);
+    color: var(--niebla);
+    font-weight: 400;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: clip;
+    max-width: 100%;
+  }
+  ::selection { background: rgba(245,151,21,.35); color: var(--hueso); }
+  img { max-width: 100%; }
+  a:focus-visible, button:focus-visible, summary:focus-visible {
+    outline: 2px solid var(--ambar); outline-offset: 3px; border-radius: 4px;
+  }
+
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 32px; }
+  .wrap-narrow { max-width: 840px; margin: 0 auto; padding: 0 32px; }
+
+  /* ============ TOPBAR ============ */
+  .topbar {
+    position: fixed; inset: 0 0 auto 0; z-index: 60;
+    padding: 20px 32px 0;
+  }
+  .topbar-inner {
+    position: relative;
+    display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    max-width: 1180px; margin: 0 auto; padding: 10px 18px 10px 22px;
+    border-radius: 9999px;
+    background: rgba(24,24,27,.55);
+    border: 1px solid rgba(250,250,250,.1);
+    box-shadow: 0 12px 34px rgba(0,0,0,.28);
+    backdrop-filter: blur(18px) saturate(150%); -webkit-backdrop-filter: blur(18px) saturate(150%);
+    transition: background .4s var(--ease), border-color .4s var(--ease), box-shadow .4s var(--ease);
+  }
+  .topbar.scrolled .topbar-inner {
+    background: rgba(18,18,21,.78);
+    border-color: rgba(250,250,250,.14);
+    box-shadow: 0 16px 40px rgba(0,0,0,.4);
+  }
+  .logo { display: flex; align-items: center; gap: 14px; min-width: 0; text-decoration: none; }
+  .logo-mark { width: 64px; height: 64px; display: grid; place-items: center; overflow: hidden; flex-shrink: 0; }
+  .logo-mark img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .logo-word { height: 30px; width: auto; display: block; }
+  .top-nav { display: flex; align-items: center; gap: 2px; margin-left: auto; }
+  .top-nav a {
+    color: rgba(250,250,250,.88); text-decoration: none; font-size: 13px; font-weight: 500;
+    letter-spacing: .01em; padding: 9px 14px; border-radius: 999px; white-space: nowrap;
+    transition: color .25s, background .25s;
+    text-shadow: 0 1px 10px rgba(9,9,11,.55);
+  }
+  .top-nav a:hover { color: var(--hueso); background: rgba(250,250,250,.06); }
+  .top-nav a.top-cta {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 10px 20px; border-radius: 9999px; margin-left: 14px;
+    background: var(--ambar); color: var(--negro); text-decoration: none;
+    font-size: 13px; font-weight: 700; letter-spacing: .01em;
+    transition: background .25s, transform .25s var(--ease);
+  }
+  .top-nav a.top-cta:hover { background: var(--ambar-claro); color: var(--negro); transform: translateY(-1px); }
+  .top-nav a.top-cta svg { width: 15px; height: 15px; }
+  .progress-track {
+    position: absolute; left: 26px; right: 26px; bottom: 6px; height: 2px;
+    border-radius: 2px; overflow: hidden; background: rgba(250,250,250,.08); z-index: 3;
+  }
+  .progress { height: 100%; width: 0%; border-radius: 2px; background: linear-gradient(90deg, var(--ambar), var(--ambar-claro)); }
+
+  /* ============ HERO ============ */
+  .hero {
+    position: relative; overflow: hidden; isolation: isolate;
+    min-height: 100svh; display: flex; align-items: center;
+    padding: 170px 0 150px; color: var(--hueso);
+    background: var(--negro);
+  }
+  .hero-video { position: absolute; inset: 0; z-index: -3; overflow: hidden; background: url('../img/image-2.jpg') center/cover no-repeat; container-type: size; }
+  .hero-video iframe {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+    width: max(100cqw, 177.78cqh); height: max(100cqh, 56.25cqw);
+    border: 0; pointer-events: none;
+    opacity: 0; transition: opacity 1.4s ease;
+  }
+  .hero-video iframe.loaded { opacity: 1; }
+  .hero-scrim {
+    position: absolute; inset: 0; z-index: -2; pointer-events: none;
+    background:
+      linear-gradient(90deg, rgba(9,9,11,.7) 0%, rgba(9,9,11,.44) 46%, rgba(9,9,11,.12) 76%, rgba(9,9,11,0) 100%),
+      rgba(9,9,11,.2);
+  }
+
+  .hero-content { position: relative; z-index: 4; max-width: 950px; }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 12px;
+    font-family: var(--mono); font-size: 11px; letter-spacing: .2em; text-transform: uppercase;
+    color: var(--ambar); margin-bottom: 30px;
+  }
+  .hero-eyebrow::before { content: ''; width: 30px; height: 1px; background: var(--ambar); flex-shrink: 0; }
+  .hero h1 {
+    font-size: clamp(2.6rem, 5.6vw, 4.8rem); line-height: 1.0; letter-spacing: -.03em; font-weight: 700;
+    max-width: 900px; margin-bottom: 28px; text-wrap: balance;
+    text-shadow: 0 2px 28px rgba(9,9,11,.5);
+  }
+  .hero h1 em { font-style: normal; color: var(--ambar); }
+  .hero p.lead {
+    font-size: 1.1rem; color: rgba(250,250,250,.92); font-weight: 300; max-width: 620px;
+    line-height: 1.75; margin-bottom: 40px;
+    text-shadow: 0 1px 18px rgba(9,9,11,.55);
+  }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 52px; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    padding: 16px 32px; border-radius: 9999px;
+    background: var(--ambar); color: var(--negro);
+    text-decoration: none; font-weight: 700; font-size: 14.5px; letter-spacing: .01em;
+    border: 0; cursor: pointer;
+    transition: background .25s, transform .25s var(--ease), box-shadow .25s var(--ease);
+    box-shadow: 0 10px 34px rgba(245,151,21,.28);
+  }
+  .btn:hover { background: var(--ambar-claro); transform: translateY(-2px); box-shadow: 0 16px 44px rgba(245,151,21,.36); }
+  .btn svg { width: 16px; height: 16px; flex-shrink: 0; }
+  .btn .arrow { transition: transform .25s var(--ease); }
+  .btn:hover .arrow { transform: translateX(4px); }
+  .hero-proof {
+    display: inline-flex; align-items: center; flex-wrap: wrap; justify-content: center; gap: 10px 16px;
+    padding: 12px 22px; border-radius: 9999px; border: 1px solid var(--linea-fuerte);
+    background: rgba(9,9,11,.5); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    color: rgba(250,250,250,.82); font-size: .92rem; text-decoration: none; transition: border-color .3s;
+  }
+  .hero-proof strong { color: var(--hueso); font-weight: 600; }
+  .hero-proof:hover { border-color: rgba(245,151,21,.6); }
+  .hero-proof-stars { display: inline-flex; gap: 3px; color: var(--ambar); }
+  .hero-proof-stars svg { width: 15px; height: 15px; }
+  .hero-proof-link { font-family: var(--mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--ambar); }
+
+  .scroll-cue {
+    position: absolute; bottom: 34px; left: 50%; transform: translateX(-50%); z-index: 4;
+    display: flex; flex-direction: column; align-items: center; gap: 8px;
+    color: rgba(250,250,250,.65); font-family: var(--mono); font-size: 10px; letter-spacing: .28em; text-transform: uppercase;
+    text-decoration: none; transition: color .3s;
+  }
+  .scroll-cue:hover { color: var(--ambar); }
+  .scroll-cue .line { width: 1px; height: 40px; background: linear-gradient(180deg, var(--ambar), transparent); animation: cue 2.2s var(--ease) infinite; }
+  @keyframes cue { 0% { transform: scaleY(.2); transform-origin: top; opacity: 0; } 40% { transform: scaleY(1); opacity: 1; } 100% { transform: scaleY(.2); transform-origin: bottom; opacity: 0; } }
+
+  /* ============ SECCIONES ============ */
+  section { padding: clamp(88px, 10vw, 128px) 0; position: relative; }
+  section + section { border-top: 1px solid var(--linea); }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 12px;
+    font-family: var(--mono); font-size: 11px; letter-spacing: .2em; text-transform: uppercase;
+    color: var(--ambar); margin-bottom: 22px;
+  }
+  .eyebrow::before { content: ''; width: 30px; height: 1px; background: var(--ambar); }
+  h2.section-title {
+    font-size: clamp(1.9rem, 3.6vw, 2.9rem); font-weight: 700; line-height: 1.06; letter-spacing: -.025em;
+    margin-bottom: 20px; max-width: 780px; color: var(--hueso); text-wrap: balance;
+  }
+  h2.section-title em { font-style: normal; color: var(--ambar); }
+  .section-intro strong { color: var(--hueso); font-weight: 600; }
+  .section-intro { font-size: 1.02rem; color: var(--niebla); max-width: 700px; margin-bottom: 54px; line-height: 1.75; font-weight: 300; }
+
+  /* ============ DIAGNÓSTICO ============ */
+  .problems { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; }
+  .problem {
+    padding: 32px 28px; border-radius: var(--r-md);
+    background: linear-gradient(165deg, rgba(226,84,63,.07), var(--carbon) 55%);
+    border: 1px solid rgba(226,84,63,.22);
+    transition: transform .35s var(--ease), border-color .35s, box-shadow .35s var(--ease);
+  }
+  .problem:hover { transform: translateY(-5px); border-color: rgba(226,84,63,.55); box-shadow: 0 22px 46px rgba(226,84,63,.1); }
+  .problem-icon {
+    position: relative; width: 46px; height: 46px; border-radius: 50%; margin-bottom: 22px;
+    display: grid; place-items: center; color: var(--dolor);
+    background: var(--dolor-soft); border: 1px solid rgba(226,84,63,.35);
+  }
+  .problem-icon svg { width: 21px; height: 21px; }
+  .problem-icon::after {
+    content: ''; position: absolute; inset: -1px; border-radius: 50%;
+    border: 1px solid rgba(226,84,63,.45);
+    animation: pain-pulse 2.6s ease-out infinite;
+  }
+  .problem:nth-child(2) .problem-icon::after { animation-delay: .5s; }
+  .problem:nth-child(3) .problem-icon::after { animation-delay: 1s; }
+  @keyframes pain-pulse {
+    0% { transform: scale(1); opacity: .6; }
+    100% { transform: scale(1.7); opacity: 0; }
+  }
+  .problem-kicker { font-family: var(--mono); font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--dolor); display: block; margin-bottom: 8px; }
+  .problem h3 { font-size: 1.12rem; font-weight: 700; letter-spacing: -.015em; margin-bottom: 10px; color: var(--hueso); }
+  .problem p { font-size: .94rem; color: var(--niebla); line-height: 1.7; font-weight: 300; }
+  @media (prefers-reduced-motion: reduce) {
+    .problem-icon::after { animation: none; }
+  }
+  .bridge {
+    margin-top: 48px; padding: 44px 40px; border-radius: var(--r-lg);
+    border: 1px solid rgba(245,151,21,.35);
+    background: linear-gradient(135deg, rgba(245,151,21,.12), rgba(245,151,21,.02));
+    text-align: center;
+  }
+  .bridge h3 {
+    font-size: clamp(1.5rem, 2.8vw, 2.15rem); font-weight: 700; letter-spacing: -.025em;
+    line-height: 1.15; color: var(--hueso); margin: 0 auto 14px; max-width: 640px; text-wrap: balance;
+  }
+  .bridge h3 em { font-style: normal; color: var(--ambar); }
+  .bridge p { font-size: 1.05rem; font-weight: 300; color: var(--niebla); margin: 0 auto 28px; max-width: 520px; }
+  .bridge .btn { padding: 15px 30px; font-size: 14px; }
+
+  /* ============ MÉTODO ============ */
+  .formats { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; }
+  .format {
+    padding: 34px 30px; background: var(--carbon); border: 1px solid var(--linea);
+    border-radius: var(--r-lg); position: relative; overflow: hidden;
+    transition: transform .4s var(--ease), border-color .4s, box-shadow .4s var(--ease);
+    transform-style: preserve-3d; will-change: transform;
+  }
+  .format:hover { border-color: rgba(245,151,21,.45); box-shadow: 0 22px 50px rgba(0,0,0,.4); }
+  .format:not(:hover) { transition: transform .6s var(--ease), border-color .4s, box-shadow .4s var(--ease); }
+  .format-glare {
+    position: absolute; inset: 0; pointer-events: none; z-index: 1;
+    opacity: 0; transition: opacity .4s ease;
+  }
+  .format:hover .format-glare { opacity: 1; }
+  .format-icon {
+    width: 50px; height: 50px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 24px;
+    background: rgba(245,151,21,.12); color: var(--ambar); border: 1px solid rgba(245,151,21,.28);
+    position: relative; overflow: visible; transition: transform .4s var(--ease), background .4s;
+  }
+  .format-icon svg { width: 23px; height: 23px; position: relative; z-index: 1; }
+  .format-kicker { font-family: var(--mono); font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--ambar); display: block; margin-bottom: 10px; }
+  .format h3 { font-size: 1.25rem; font-weight: 600; letter-spacing: -.02em; margin-bottom: 12px; color: var(--hueso); }
+  .format p { font-size: .94rem; color: var(--niebla); line-height: 1.72; font-weight: 300; }
+
+  /* Cámara: destello de disparo al hover */
+  .format-camera .format-icon::before {
+    content: ''; position: absolute; inset: 0; border-radius: inherit;
+    background: var(--ambar); opacity: 0; transform: scale(.4);
+    transition: opacity .12s ease, transform .12s ease;
+  }
+  .format-camera:hover .format-icon::before { animation: shutter-flash .55s ease; }
+  .format-camera:hover .format-icon { transform: scale(1.08); background: rgba(245,151,21,.18); }
+  @keyframes shutter-flash {
+    0% { opacity: 0; transform: scale(.4); }
+    18% { opacity: .9; transform: scale(1); }
+    45% { opacity: 0; transform: scale(1); }
+    100% { opacity: 0; transform: scale(1); }
+  }
+
+  /* Reels: barras de progreso tipo historias */
+  .format-reel .format-icon { overflow: hidden; }
+  .reel-bars {
+    position: absolute; left: 50%; top: 7px; transform: translateX(-50%);
+    display: flex; gap: 3px; z-index: 2;
+  }
+  .reel-bars i {
+    width: 6px; height: 2px; border-radius: 1px; background: rgba(245,151,21,.35);
+    transition: background .25s ease;
+  }
+  .format-reel:hover .reel-bars i { animation: reel-fill 1.4s ease infinite; }
+  .format-reel:hover .reel-bars i:nth-child(1) { animation-delay: 0s; }
+  .format-reel:hover .reel-bars i:nth-child(2) { animation-delay: .22s; }
+  .format-reel:hover .reel-bars i:nth-child(3) { animation-delay: .44s; }
+  @keyframes reel-fill { 0%, 100% { background: rgba(245,151,21,.35); } 40% { background: var(--ambar); } }
+  .format-reel:hover .format-icon svg { animation: reel-pulse 1.4s var(--ease) infinite; }
+  @keyframes reel-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.12); } }
+  .format-reel .format-icon::after {
+    content: ''; position: absolute; inset: 0; border-radius: inherit;
+    border: 1px solid var(--ambar); opacity: 0; transform: scale(1);
+  }
+  .format-reel:hover .format-icon::after { animation: reel-ripple 1.4s ease infinite; }
+  @keyframes reel-ripple {
+    0% { opacity: .6; transform: scale(1); }
+    100% { opacity: 0; transform: scale(1.55); }
+  }
+
+  /* Drone: órbita continua, siempre en vuelo */
+  .format-drone .format-icon::after {
+    content: ''; position: absolute; inset: -9px; border-radius: 50%;
+    background: radial-gradient(circle 2.6px at 50% 3px, var(--ambar) 97%, transparent 100%);
+    opacity: .8; animation: orbit 5s linear infinite;
+  }
+  .format-drone:hover .format-icon::after { animation-duration: 1.6s; }
+  .format-drone:hover .format-icon svg { animation: drone-tilt .9s var(--ease); }
+  @keyframes orbit { to { transform: rotate(360deg); } }
+  @keyframes drone-tilt {
+    0%, 100% { transform: rotate(0deg); }
+    30% { transform: rotate(-8deg); }
+    65% { transform: rotate(6deg); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .format-drone .format-icon::after { animation: none; }
+  }
+
+  /* ============ CASOS / PRUEBA ============ */
+  .projects { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 26px; align-items: start; }
+  .project { display: flex; flex-direction: column; }
+  .project-video {
+    border-radius: var(--r-md); overflow: hidden; position: relative;
+    background: #000; border: 1px solid var(--linea-fuerte);
+    max-width: 330px; width: 100%; margin: 0 auto 20px;
+    transition: transform .4s var(--ease), border-color .4s, box-shadow .4s var(--ease);
+  }
+  .project:hover .project-video { transform: translateY(-6px); border-color: rgba(245,151,21,.5); box-shadow: 0 24px 60px rgba(0,0,0,.5), 0 0 44px rgba(245,151,21,.08); }
+  .project-video iframe {
+    width: 100%; aspect-ratio: 9/16; height: auto; border: 0; display: block;
+    transform: scale(1.2); transform-origin: 50% 50%;
+  }
+  .project-meta { text-align: center; max-width: 330px; margin: 0 auto; }
+  .project-client { font-family: var(--mono); font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--ambar); margin-bottom: 8px; }
+  .project-title { font-size: 1.14rem; font-weight: 600; letter-spacing: -.015em; margin-bottom: 16px; color: var(--hueso); }
+  .project-metrics { display: flex; gap: 10px; margin: 0 0 14px; }
+  .project-metric {
+    flex: 1 1 0; min-width: 0; padding: 12px 8px; border-radius: 12px;
+    background: rgba(245,151,21,.07); border: 1px solid rgba(245,151,21,.25);
+  }
+  .project-metric strong { display: block; font-size: 1.2rem; font-weight: 700; letter-spacing: -.02em; color: var(--ambar); line-height: 1.05; }
+  .project-metric span { display: block; font-family: var(--mono); font-size: 8px; letter-spacing: .06em; text-transform: uppercase; color: var(--niebla-2); margin-top: 5px; line-height: 1.35; }
+  .project-desc { font-size: .88rem; color: var(--niebla); line-height: 1.6; font-weight: 300; }
+  .project-desc strong { color: var(--hueso); font-weight: 600; }
+
+  .gallery-head { margin-top: clamp(72px, 8vw, 104px); display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 30px; }
+  .gallery-head h3 { font-size: clamp(1.4rem, 2.4vw, 1.8rem); font-weight: 600; letter-spacing: -.02em; color: var(--hueso); }
+  .gallery-head p { font-size: .94rem; color: var(--niebla); margin-top: 6px; font-weight: 300; }
+  .gallery-hint { font-family: var(--mono); font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--ambar); white-space: nowrap; }
+  .photo-gallery { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; }
+  .photo-slot {
+    aspect-ratio: 4/5; border-radius: var(--r-md); overflow: hidden; position: relative;
+    background: var(--carbon); border: 1px solid var(--linea);
+    cursor: zoom-in; padding: 0;
+    transition: transform .35s var(--ease), border-color .35s, box-shadow .35s var(--ease);
+  }
+  .photo-slot:hover { transform: translateY(-4px); border-color: rgba(245,151,21,.5); box-shadow: 0 18px 44px rgba(0,0,0,.45); }
+  .photo-slot img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .8s var(--ease); }
+  .photo-slot:hover img { transform: scale(1.05); }
+  .photo-slot::after {
+    content: '+'; position: absolute; right: 12px; bottom: 12px; width: 32px; height: 32px;
+    display: grid; place-items: center; border-radius: 50%; font-size: 19px; font-weight: 300;
+    background: rgba(9,9,11,.7); color: var(--ambar); border: 1px solid rgba(245,151,21,.4);
+    opacity: 0; transition: opacity .3s; pointer-events: none;
+  }
+  .photo-slot:hover::after { opacity: 1; }
+
+  /* ============ TESTIMONIO ============ */
+  .quote-block { text-align: center; max-width: 800px; margin: 0 auto; }
+  .quote-block + .quote-block { margin-top: 56px; padding-top: 56px; border-top: 1px solid var(--linea); }
+  .quote-stars {
+    display: inline-flex; gap: 6px; margin: 0 auto 28px; color: var(--ambar);
+  }
+  .quote-stars svg { width: 22px; height: 22px; }
+  .quote-stars svg { animation: star-pop .5s var(--ease) both; }
+  .quote-stars svg:nth-child(1) { animation-delay: .05s; }
+  .quote-stars svg:nth-child(2) { animation-delay: .13s; }
+  .quote-stars svg:nth-child(3) { animation-delay: .21s; }
+  .quote-stars svg:nth-child(4) { animation-delay: .29s; }
+  .quote-stars svg:nth-child(5) { animation-delay: .37s; }
+  @keyframes star-pop { 0% { opacity: 0; transform: scale(.4) rotate(-18deg); } 100% { opacity: 1; transform: none; } }
+  .quote-block blockquote p {
+    font-size: clamp(1.35rem, 2.6vw, 1.85rem); font-weight: 500; letter-spacing: -.02em;
+    line-height: 1.4; color: var(--hueso); margin-bottom: 30px; text-wrap: balance;
+  }
+  .quote-block blockquote p::before { content: '“'; color: var(--ambar); }
+  .quote-block blockquote p::after { content: '”'; color: var(--ambar); }
+  .quote-author strong { display: block; font-size: 1rem; font-weight: 600; color: var(--hueso); margin-bottom: 4px; }
+  .quote-author span { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--niebla-2); }
+
+  /* ============ PROGRAMAS ============ */
+  .offer { background: linear-gradient(180deg, var(--negro) 0%, var(--brasa) 38%, var(--negro) 100%); }
+  .offer::before {
+    content: ''; position: absolute; top: 20%; left: 50%; transform: translateX(-50%);
+    width: 720px; height: 520px; border-radius: 50%; pointer-events: none;
+    background: radial-gradient(circle, rgba(245,151,21,.1), transparent 65%);
+  }
+  .programs { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 22px; align-items: stretch; position: relative; }
+  .program {
+    background: var(--carbon); padding: 38px 30px 30px; border: 1px solid var(--linea);
+    border-radius: var(--r-lg); position: relative;
+    display: flex; flex-direction: column;
+    transition: transform .35s var(--ease), border-color .35s, box-shadow .35s var(--ease);
+  }
+  .program:hover { transform: translateY(-5px); border-color: rgba(245,151,21,.4); }
+  .program.featured {
+    background: linear-gradient(180deg, #1a1409 0%, var(--carbon) 60%);
+    border: 1px solid rgba(245,151,21,.65);
+    box-shadow: 0 24px 70px rgba(0,0,0,.5), 0 0 60px rgba(245,151,21,.1);
+    transform: translateY(-10px);
+  }
+  .program.featured:hover { transform: translateY(-15px); border-color: var(--ambar); }
+  .program-badge {
+    position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+    background: var(--ambar); color: var(--negro);
+    padding: 7px 18px; font-family: var(--mono); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; font-weight: 700;
+    border-radius: 9999px; white-space: nowrap; box-shadow: 0 10px 26px rgba(245,151,21,.35);
+  }
+  .program-num { font-family: var(--mono); font-size: 10px; color: var(--ambar); letter-spacing: .2em; text-transform: uppercase; margin-bottom: 16px; }
+  .program-name { font-size: 1.5rem; font-weight: 700; letter-spacing: -.025em; color: var(--hueso); margin-bottom: 8px; }
+  .program-for { font-size: .95rem; color: var(--niebla); margin-bottom: 24px; line-height: 1.6; font-weight: 300; }
+  .program-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 4px; }
+  .program-price { font-size: 2.5rem; font-weight: 700; letter-spacing: -.03em; color: var(--hueso); line-height: 1; }
+  .program-price-note { font-family: var(--mono); font-size: 11px; color: var(--niebla-2); }
+  .program-chip {
+    display: inline-block; margin-top: 12px; padding: 5px 12px; border-radius: 9999px;
+    background: rgba(245,151,21,.12); border: 1px solid rgba(245,151,21,.4);
+    font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--ambar);
+    align-self: flex-start;
+  }
+  .program h4 { font-family: var(--mono); font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: var(--ambar); margin: 26px 0 12px; padding-top: 22px; border-top: 1px solid var(--linea); }
+  .program ul { list-style: none; }
+  .program li { font-size: .92rem; color: var(--niebla); padding: 5px 0 5px 26px; position: relative; line-height: 1.55; font-weight: 300; }
+  .program li::before {
+    content: ''; position: absolute; left: 0; top: 9px; width: 14px; height: 14px;
+    background-color: var(--ambar);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;
+  }
+  .program li strong, .seasons-col li strong { color: var(--hueso); font-weight: 600; }
+  .program-result { margin: 22px 0; padding: 16px 18px; border-radius: var(--r-md); background: rgba(245,151,21,.07); border: 1px solid rgba(245,151,21,.22); font-size: .92rem; color: var(--hueso); line-height: 1.55; }
+  .program-result span { display: block; font-family: var(--mono); font-size: 9.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--ambar); margin-bottom: 6px; }
+  .program-result + .program-cta { margin-top: auto; }
+  .program-cta { margin-top: 18px; width: 100%; padding: 15px 20px; font-size: 14px; }
+  .program-cta.ghost { background: transparent; color: var(--hueso); border: 1px solid var(--linea-fuerte); box-shadow: none; }
+  .program-cta.ghost:hover { background: rgba(250,250,250,.06); border-color: rgba(245,151,21,.6); transform: translateY(-2px); }
+
+  .upgrade-note {
+    margin-top: 34px; padding: 22px 28px; border-radius: var(--r-md);
+    background: rgba(245,151,21,.07); border: 1px dashed rgba(245,151,21,.45);
+    display: flex; gap: 16px; align-items: flex-start; position: relative;
+  }
+  .upgrade-note svg { width: 22px; height: 22px; color: var(--ambar); flex-shrink: 0; margin-top: 2px; }
+  .upgrade-note p { font-size: .93rem; color: var(--niebla); line-height: 1.65; margin: 0; font-weight: 300; }
+  .upgrade-note strong { display: block; color: var(--hueso); font-weight: 600; font-size: 1rem; margin-bottom: 6px; }
+
+  .assurance { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; margin-top: 20px; position: relative; }
+  .assurance-item {
+    display: flex; align-items: center; gap: 14px; padding: 18px 22px;
+    background: var(--carbon); border: 1px solid var(--linea); border-radius: var(--r-md);
+  }
+  .assurance-item svg { width: 22px; height: 22px; color: var(--ambar); flex-shrink: 0; }
+  .assurance-item span { font-size: .85rem; color: var(--niebla); line-height: 1.5; font-weight: 300; }
+  .assurance-item strong { color: var(--hueso); font-weight: 600; display: block; font-size: .89rem; }
+
+  /* ============ PILARES ============ */
+  .benefits-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
+  .benefit {
+    padding: 30px; border-radius: var(--r-lg);
+    background: var(--carbon); border: 1px solid var(--linea);
+    display: flex; gap: 20px; align-items: flex-start;
+    transition: transform .35s var(--ease), border-color .35s;
+  }
+  .benefit:hover { transform: translateY(-4px); border-color: rgba(245,151,21,.4); }
+  .benefit-icon {
+    width: 46px; height: 46px; border-radius: 13px; display: grid; place-items: center; flex-shrink: 0;
+    background: rgba(245,151,21,.12); color: var(--ambar); border: 1px solid rgba(245,151,21,.28);
+  }
+  .benefit-icon svg { width: 21px; height: 21px; }
+  .benefit h3 { font-size: 1.08rem; font-weight: 600; letter-spacing: -.015em; color: var(--hueso); margin-bottom: 8px; }
+  .benefit p { font-size: .93rem; color: var(--niebla); line-height: 1.7; font-weight: 300; }
+
+  /* ============ PROCESO ============ */
+  .steps { max-width: 720px; margin: 0 auto; position: relative; padding-left: 8px; }
+  .steps::before { content: ''; position: absolute; left: 29px; top: 30px; bottom: 30px; width: 2px; border-radius: 2px; background: rgba(245,151,21,.15); }
+  .steps-fill {
+    position: absolute; left: 29px; top: 30px; width: 2px; height: 0; border-radius: 2px;
+    background: linear-gradient(180deg, var(--ambar), var(--ambar-claro));
+    box-shadow: 0 0 12px rgba(245,151,21,.5);
+    will-change: height;
+  }
+  .steps-fill::after {
+    content: ''; position: absolute; left: 50%; bottom: -3px; transform: translateX(-50%);
+    width: 8px; height: 8px; border-radius: 50%; background: var(--ambar);
+    box-shadow: 0 0 0 4px rgba(245,151,21,.2), 0 0 14px rgba(245,151,21,.7);
+    opacity: 0; transition: opacity .3s;
+  }
+  .steps-fill.on::after { opacity: 1; }
+  .step { display: flex; gap: 26px; align-items: flex-start; padding: 24px 0; position: relative; }
+  .step-num {
+    width: 44px; height: 44px; border-radius: 50%; flex-shrink: 0; z-index: 1;
+    display: grid; place-items: center;
+    font-family: var(--mono); font-size: 12px; color: rgba(245,151,21,.55);
+    background: var(--negro); border: 1px solid rgba(245,151,21,.35);
+    transition: color .4s var(--ease), border-color .4s var(--ease), background .4s var(--ease), box-shadow .4s var(--ease), transform .4s var(--ease);
+  }
+  .step.active .step-num {
+    color: var(--negro); font-weight: 700; background: var(--ambar); border-color: var(--ambar);
+    box-shadow: 0 0 22px rgba(245,151,21,.45); transform: scale(1.08);
+  }
+  .step-body { padding-top: 8px; }
+  .step-body h3 { font-size: 1.06rem; font-weight: 600; letter-spacing: -.015em; color: var(--hueso); margin-bottom: 4px; transition: color .4s; }
+  .step-body p { font-size: .93rem; color: var(--niebla); font-weight: 300; }
+
+  /* ============ QUIÉN SOY ============ */
+  .about-grid { display: grid; grid-template-columns: 340px 1fr; gap: 56px; align-items: start; }
+  .about-portrait-wrap { position: relative; }
+  .about-portrait-wrap::before {
+    content: ''; position: absolute; inset: 16px -16px -16px 16px; border-radius: var(--r-lg);
+    border: 1px solid rgba(245,151,21,.5); pointer-events: none;
+  }
+  .about-portrait {
+    aspect-ratio: 3/4; border-radius: var(--r-lg); position: relative; overflow: hidden;
+    background: var(--carbon) center/cover no-repeat;
+    border: 1px solid var(--linea-fuerte);
+  }
+  .about-portrait::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(9,9,11,.5) 100%); pointer-events: none; }
+  .portrait-caption {
+    position: absolute; left: 18px; bottom: 16px; z-index: 1; color: var(--hueso);
+    font-family: var(--mono); font-size: 10px; letter-spacing: .16em; text-transform: uppercase;
+  }
+  .about-body p { font-size: .98rem; color: var(--niebla); margin-bottom: 18px; line-height: 1.85; font-weight: 300; }
+  .about-body p strong { color: var(--hueso); font-weight: 600; }
+  .about-body .about-statement {
+    font-size: clamp(1.25rem, 1.8vw, 1.5rem); font-weight: 400; line-height: 1.4; letter-spacing: -.015em;
+    color: var(--hueso); margin-top: 28px; padding-top: 26px; border-top: 1px solid var(--linea);
+  }
+  .about-body .about-statement strong { font-weight: 600; color: var(--ambar); }
+  .credentials { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; margin-top: 30px; }
+  .credential {
+    padding: 20px; background: var(--carbon); border: 1px solid var(--linea);
+    border-radius: var(--r-md); position: relative;
+  }
+  .credential::before { content: ''; position: absolute; top: 0; left: 20px; width: 30px; height: 2px; background: var(--ambar); }
+  .credential-label { font-family: var(--mono); font-size: 9.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--ambar); margin-bottom: 8px; }
+  .credential-value { font-size: .92rem; color: var(--hueso); font-weight: 500; line-height: 1.5; }
+
+  /* ============ FAQ ============ */
+  .faq-list { max-width: 800px; margin: 0 auto; }
+  .faq-item { border-bottom: 1px solid var(--linea); }
+  .faq-item summary {
+    list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    padding: 24px 4px; font-size: 1.05rem; font-weight: 600; letter-spacing: -.01em; color: var(--hueso);
+    transition: color .25s;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary:hover { color: var(--ambar); }
+  .faq-icon {
+    width: 30px; height: 30px; border-radius: 50%; flex-shrink: 0; position: relative;
+    border: 1px solid rgba(245,151,21,.45); transition: transform .35s var(--ease), background .3s;
+  }
+  .faq-icon::before, .faq-icon::after {
+    content: ''; position: absolute; top: 50%; left: 50%; background: var(--ambar);
+    transition: background .3s;
+  }
+  .faq-icon::before { width: 12px; height: 1.5px; transform: translate(-50%,-50%); }
+  .faq-icon::after { width: 1.5px; height: 12px; transform: translate(-50%,-50%); }
+  .faq-item[open] .faq-icon { transform: rotate(45deg); background: var(--ambar); }
+  .faq-item[open] .faq-icon::before, .faq-item[open] .faq-icon::after { background: var(--negro); }
+  .faq-a { padding: 0 44px 26px 4px; font-size: .96rem; color: var(--niebla); line-height: 1.75; max-width: 680px; font-weight: 300; }
+
+  /* ============ CTA FINAL — GOLDEN HOUR ============ */
+  .cta-final {
+    background: linear-gradient(160deg, #f8bd64 0%, var(--ambar) 45%, #df830c 100%);
+    color: var(--negro); padding: clamp(100px, 12vw, 150px) 0; text-align: center;
+    position: relative; overflow: hidden;
+  }
+  .cta-final::after {
+    content: ''; position: absolute; inset: 0; pointer-events: none; opacity: .35; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E");
+  }
+  .cta-final .wrap { position: relative; z-index: 1; }
+  .cta-eyebrow { display: inline-block; font-family: var(--mono); font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: rgba(9,9,11,.82); margin-bottom: 24px; }
+  .cta-final h2 {
+    font-size: clamp(2.1rem, 4vw, 3.4rem); font-weight: 700; letter-spacing: -.03em;
+    line-height: 1.05; margin: 0 auto 20px; max-width: 840px; text-wrap: balance; color: var(--negro);
+  }
+  .cta-final h2 .blanco { color: var(--hueso); }
+  .cta-sub { font-size: 1.05rem; color: rgba(9,9,11,.75); max-width: 560px; margin: 0 auto 42px; line-height: 1.7; font-weight: 400; }
+  .cta-final .hero-actions { justify-content: center; margin-bottom: 0; }
+  .btn-negro {
+    background: var(--negro); color: var(--hueso); box-shadow: 0 14px 38px rgba(9,9,11,.35);
+  }
+  .btn-negro:hover { background: #1c1c21; box-shadow: 0 18px 48px rgba(9,9,11,.4); }
+
+  /* ============ FOOTER ============ */
+  .site-footer { background: var(--negro); color: var(--niebla-2); padding: 44px 0; font-size: .84rem; border-top: 1px solid var(--linea); }
+  .site-footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+  .footer-brand { display: flex; align-items: center; gap: 14px; }
+  .footer-brand img { height: 19px; width: auto; opacity: .92; }
+  .footer-brand span { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; }
+  .site-footer a { color: var(--niebla); text-decoration: none; transition: color .25s; }
+  .site-footer a:hover { color: var(--ambar); }
+  .footer-tc { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; }
+  .footer-right { display: flex; align-items: center; gap: 18px; }
+  .footer-ig {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 36px; height: 36px; border-radius: 50%;
+    border: 1px solid var(--linea); color: var(--niebla);
+    transition: color .25s, border-color .25s;
+  }
+  .footer-ig:hover { color: var(--ambar); border-color: rgba(245,151,21,.5); }
+  .footer-ig svg { width: 16px; height: 16px; }
+
+  /* ============ FAB WHATSAPP ============ */
+  .fab {
+    position: fixed; right: 26px; bottom: 26px; z-index: 70;
+    display: flex; align-items: center;
+    background: var(--ambar); color: var(--negro); text-decoration: none;
+    border-radius: 9999px; padding: 15px;
+    box-shadow: 0 16px 42px rgba(245,151,21,.4);
+    transform: translateY(120px); opacity: 0;
+    transition: transform .5s var(--ease), opacity .5s var(--ease), background .3s;
+  }
+  .fab.show { transform: translateY(0); opacity: 1; }
+  .fab:hover { background: var(--ambar-claro); }
+  .fab svg { width: 24px; height: 24px; flex-shrink: 0; }
+  .fab-label {
+    max-width: 0; overflow: hidden; white-space: nowrap;
+    font-size: 13px; font-weight: 700; letter-spacing: .01em;
+    transition: max-width .45s var(--ease), padding .45s var(--ease);
+  }
+  .fab:hover .fab-label { max-width: 200px; padding-left: 12px; padding-right: 4px; }
+
+  /* ============ LIGHTBOX ============ */
+  .lightbox {
+    position: fixed; inset: 0; z-index: 90; display: none;
+    align-items: center; justify-content: center; padding: 5vh 5vw;
+    background: rgba(9,9,11,.92); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: 100%; max-height: 90vh; border-radius: 12px; box-shadow: 0 40px 90px rgba(0,0,0,.6); }
+  .lb-close, .lb-prev, .lb-next {
+    position: absolute; width: 46px; height: 46px; border-radius: 50%;
+    background: rgba(250,250,250,.07); border: 1px solid var(--linea-fuerte); color: var(--hueso);
+    display: grid; place-items: center; cursor: pointer; font-size: 20px;
+    transition: background .25s, border-color .25s; -webkit-tap-highlight-color: transparent;
+  }
+  .lb-close:hover, .lb-prev:hover, .lb-next:hover { background: rgba(245,151,21,.25); border-color: rgba(245,151,21,.5); }
+  .lb-close { top: 22px; right: 22px; }
+  .lb-prev { left: 18px; top: 50%; transform: translateY(-50%); }
+  .lb-next { right: 18px; top: 50%; transform: translateY(-50%); }
+
+  /* ============ REVEAL ============ */
+  .reveal { opacity: 0; transform: translateY(26px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
+  .reveal.visible { opacity: 1; transform: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .reveal { opacity: 1; transform: none; }
+  }
+
+  /* ============ TRANSFORMACIÓN ============ */
+  .shift-list { list-style: none; margin-top: 8px; }
+  .shift-list li {
+    position: relative; padding: 16px 0 16px 44px;
+    border-bottom: 1px solid var(--linea);
+    font-weight: 300; line-height: 1.5;
+  }
+  .shift-list li:last-child { border-bottom: 0; }
+  .shift-list li.no { font-size: clamp(1.05rem, 1.9vw, 1.3rem); color: var(--niebla-2); }
+  .shift-list li.no::before {
+    content: ''; position: absolute; left: 6px; top: 50%; margin-top: -8px;
+    width: 16px; height: 16px; background-color: var(--niebla-2); opacity: .7;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M18 6L6 18M6 6l12 12'/%3E%3C/svg%3E") center/contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M18 6L6 18M6 6l12 12'/%3E%3C/svg%3E") center/contain no-repeat;
+  }
+  .shift-list li.yes {
+    font-size: clamp(1.35rem, 2.7vw, 1.95rem); font-weight: 600; letter-spacing: -.025em;
+    color: var(--hueso); line-height: 1.3; padding-top: 30px; margin-top: 12px;
+    border-top: 1px solid rgba(245,151,21,.35); text-wrap: balance;
+  }
+  .shift-list li.yes strong { color: var(--ambar); font-weight: 600; }
+  .shift-list li.yes::before {
+    content: ''; position: absolute; left: 4px; top: 38px;
+    width: 20px; height: 20px; background-color: var(--ambar);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;
+  }
+
+  /* Estrategia: retícula de encuadre que se cierra al hover */
+  .format-strategy:hover .format-icon { transform: scale(1.08); background: rgba(245,151,21,.18); }
+  .format-strategy .format-icon::after {
+    content: ''; position: absolute; inset: 12px; border-radius: 4px;
+    border: 1px solid var(--ambar); opacity: 0;
+    transition: inset .45s var(--ease), opacity .45s var(--ease);
+  }
+  .format-strategy:hover .format-icon::after { inset: 4px; opacity: .75; }
+
+  /* ============ TÉCNICAS ============ */
+
+  /* ============ PROGRAMAS · 2 COLUMNAS ============ */
+  .programs.programs-2 { grid-template-columns: repeat(2, minmax(0,1fr)); max-width: 920px; margin: 0 auto; }
+  .program-step { font-family: var(--mono); font-size: 9.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--niebla-2); margin-bottom: 8px; }
+
+  /* ============ SEASONS · PANEL DE CONTINUIDAD ============ */
+  .seasons {
+    margin-top: 26px; padding: 44px 40px; border-radius: var(--r-lg); position: relative;
+    background: linear-gradient(150deg, rgba(245,151,21,.09), var(--carbon) 58%);
+    border: 1px solid rgba(245,151,21,.3);
+  }
+  .seasons-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 30px; flex-wrap: wrap; }
+  .seasons-order {
+    display: inline-flex; align-items: center; gap: 9px; margin-bottom: 14px;
+    padding: 6px 14px 6px 10px; border-radius: 9999px;
+    background: rgba(9,9,11,.5); border: 1px solid var(--linea-fuerte);
+    font-family: var(--mono); font-size: 9.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--niebla);
+  }
+  .seasons-order b { color: var(--ambar); font-weight: 700; }
+  .seasons-name { font-size: 1.6rem; font-weight: 700; letter-spacing: -.025em; color: var(--hueso); margin-bottom: 8px; }
+  .seasons-tagline { font-size: .96rem; color: var(--niebla); font-weight: 300; max-width: 480px; line-height: 1.6; }
+  .seasons-price { text-align: right; flex-shrink: 0; }
+  .seasons-price strong { display: block; font-size: 2.4rem; font-weight: 700; letter-spacing: -.03em; color: var(--hueso); line-height: 1; }
+  .seasons-price span { font-family: var(--mono); font-size: 11px; color: var(--niebla-2); display: block; margin-top: 8px; }
+  .seasons-cols { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 40px; margin-top: 30px; padding-top: 28px; border-top: 1px solid var(--linea); }
+  .seasons-col h4 { font-family: var(--mono); font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: var(--ambar); margin-bottom: 12px; }
+  .seasons-col ul { list-style: none; }
+  .seasons-col li { font-size: .9rem; color: var(--niebla); padding: 5px 0 5px 24px; position: relative; line-height: 1.55; font-weight: 300; }
+  .seasons-col li::before {
+    content: ''; position: absolute; left: 0; top: 9px; width: 13px; height: 13px;
+    background-color: var(--ambar);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;
+  }
+  .seasons-calendar { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; }
+  .season-card {
+    padding: 18px 18px 20px; border-radius: var(--r-md);
+    background: rgba(9,9,11,.45); border: 1px solid var(--linea);
+    transition: border-color .35s, transform .35s var(--ease);
+  }
+  .season-card:hover { border-color: rgba(245,151,21,.4); transform: translateY(-3px); }
+  .season-when { font-family: var(--mono); font-size: 9.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--ambar); margin-bottom: 8px; }
+  .season-what { font-size: .87rem; color: var(--niebla); line-height: 1.55; font-weight: 300; }
+  .seasons-foot { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-top: 30px; padding-top: 26px; border-top: 1px solid var(--linea); }
+  .seasons-note { font-size: .82rem; color: var(--niebla-2); line-height: 1.6; font-weight: 300; max-width: 480px; }
+  .seasons-foot .btn { padding: 14px 28px; font-size: 14px; }
+
+  /* ============ BESPOKE ============ */
+  .bespoke {
+    margin-top: 20px; padding: 22px 28px; border-radius: var(--r-md); position: relative;
+    background: var(--carbon); border: 1px solid var(--linea);
+    display: flex; align-items: center; justify-content: space-between; gap: 22px; flex-wrap: wrap;
+  }
+  .bespoke p { font-size: .93rem; color: var(--niebla); line-height: 1.6; margin: 0; font-weight: 300; }
+  .bespoke strong { color: var(--hueso); font-weight: 600; }
+  .bespoke a { color: var(--ambar); text-decoration: none; font-weight: 600; font-size: .93rem; white-space: nowrap; border-bottom: 1px solid rgba(245,151,21,.4); transition: border-color .25s; }
+  .bespoke a:hover { border-color: var(--ambar); }
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width: 1140px) {
+    .top-nav a:not(.top-cta) { padding: 9px 10px; font-size: 12.5px; }
+    .top-nav a.top-cta { margin-left: 8px; }
+  }
+  @media (max-width: 980px) {
+    .top-nav a[href="#diagnostico"], .top-nav a[href="#quien"] { display: none; }
+  }
+  @media (max-width: 1020px) {
+    .formats, .problems, .programs, .projects, .credentials, .assurance { grid-template-columns: 1fr; }
+    .programs.programs-2 { grid-template-columns: 1fr; }
+    .seasons { padding: 34px 26px; }
+    .seasons-head { flex-direction: column; }
+    .seasons-price { text-align: left; }
+    .seasons-cols { grid-template-columns: 1fr; gap: 22px; }
+    .seasons-calendar { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    .benefits-grid { grid-template-columns: 1fr; }
+    .photo-gallery { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    .about-portrait-wrap { max-width: 360px; }
+    .program.featured { transform: none; }
+    .program.featured:hover { transform: translateY(-5px); }
+    .project-video { max-width: 300px; }
+  }
+  @media (max-width: 720px) {
+    .wrap, .wrap-narrow { padding: 0 22px; }
+    .topbar { padding: 14px 14px 0; }
+    .topbar-inner { padding: 10px 14px; border-radius: 9999px; }
+    .progress-track { left: 20px; right: 20px; }
+    .top-nav a:not(.top-cta) { display: none; }
+    .top-nav a.top-cta { margin-left: 0; padding: 10px 16px; }
+    .logo-word { display: none; }
+    .hero { min-height: auto; padding: 132px 0 96px; }
+    .hero-eyebrow { font-size: 9.5px; letter-spacing: .14em; }
+    .hero-actions { flex-direction: column; align-items: stretch; }
+    .hero-proof { border-radius: var(--r-md); text-align: center; padding: 16px 20px; }
+    .btn { width: 100%; }
+    .scroll-cue { display: none; }
+    .photo-gallery { grid-template-columns: 1fr; }
+    .bridge { padding: 34px 24px; }
+    .bridge .btn { width: auto; }
+    .site-footer .wrap { flex-direction: column; align-items: flex-start; }
+    .fab { right: 18px; bottom: 18px; }
+    .faq-a { padding-right: 4px; }
+    .benefit { flex-direction: column; }
+    .seasons-calendar { grid-template-columns: 1fr; }
+    .seasons-foot .btn { width: 100%; }
+    .bespoke { flex-direction: column; align-items: flex-start; }
+  }
+
+  /* ---- Propuesta personalizada ---- */
+  .kpis { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; margin: 40px 0 0; }
+  .kpi { border: 1px solid var(--linea); border-radius: var(--r-md); padding: 22px 22px 20px; background: var(--carbon); }
+  .kpi strong { display: block; font-size: 1.9rem; font-weight: 700; letter-spacing: -.03em; color: var(--ambar); line-height: 1; }
+  .kpi span { display: block; font-family: var(--mono); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--niebla-2); margin-top: 10px; line-height: 1.45; }
+  .kpi-note { font-size: .8rem; color: var(--niebla-2); margin-top: 14px; font-weight: 300; }
+  .personal { font-size: 1.12rem; line-height: 1.8; color: var(--niebla); font-weight: 300; }
+  .personal strong { color: var(--hueso); font-weight: 600; }
+  .personal + .personal { margin-top: 18px; }
+  .ideas-grid { margin-top: 10px; }
+  .idea-num { font-family: var(--mono); font-size: 11px; color: var(--ambar); letter-spacing: .08em; display: block; margin-bottom: 8px; }
+  @media (max-width: 720px) { .kpis { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<!-- ============ TOPBAR ============ -->
+<header class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <a class="logo" href="#" aria-label="Kulmen Visuals — inicio">
+      <span class="logo-mark"><img src="../logos/KV__isotipo blanco.png" alt="Kulmen Visuals"></span>
+      <img class="logo-word" src="../logos/KV__logotipo blanco.png" alt="Kulmen Visuals">
+    </a>
+    <nav class="top-nav" aria-label="Navegación principal">
+      <a href="#vosotros">Lo que vi</a>
+      <a href="#ideas">Ideas</a>
+      <a href="#trabajo">Casos</a>
+      <a href="#programas">Propuesta</a>
+      <a href="#quien">Quién soy</a>
+      <a class="top-cta" data-wa data-wa-msg="Hola Io, somos Glamping do Mar. Hemos visto la propuesta y nos gustaría hablar contigo." href="#">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.8-4.3-.1-.2-1.2-1.5-1.2-2.9s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.3-.1.6.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .2 0 .7-.3 1.3z"/></svg>
+        Hablemos
+      </a>
+    </nav>
+    <div class="progress-track" aria-hidden="true"><div class="progress" id="progress"></div></div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio">
+  <div class="hero-video" id="heroVideo" aria-hidden="true"></div>
+  <div class="hero-scrim" aria-hidden="true"></div>
+  <div class="wrap hero-content">
+    <div class="hero-eyebrow reveal">Propuesta para Glamping do Mar · Baiona</div>
+    <h1 class="reveal">Ya tenéis el lugar y la audiencia. <em>Ahora, una imagen que sea vuestra.</em></h1>
+    <p class="lead reveal">Una propuesta de contenido pensada para los elipsoides, las vistas a las Cíes y todo lo que pasa en la finca a lo largo del año. Para que quien os descubre en redes acabe reservando en vuestra web.</p>
+    <div class="hero-actions reveal">
+      <a class="btn" data-wa data-wa-msg="Hola Io, somos Glamping do Mar. Hemos visto la propuesta y nos gustaría hablar contigo." href="#">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.8-4.3-.1-.2-1.2-1.5-1.2-2.9s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.3-.1.6.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .2 0 .7-.3 1.3z"/></svg>
+        Hablemos de Glamping do Mar
+      </a>
+    </div>
+    <a class="hero-proof reveal" href="#trabajo">
+      <span class="hero-proof-stars" role="img" aria-label="5 de 5 estrellas"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></span>
+      <span>Alojamientos que ya han ganado <strong>visibilidad y seguidores</strong> con Kulmen</span>
+      <span class="hero-proof-link">Ver resultados →</span>
+    </a>
+  </div>
+  <a class="scroll-cue" href="#vosotros" aria-label="Bajar a la siguiente sección">Descubrir<span class="line"></span></a>
+</section>
+
+<!-- ============ LO QUE VI ============ -->
+<section id="vosotros">
+  <div class="wrap-narrow">
+    <span class="eyebrow reveal">Por qué os escribo</span>
+    <h2 class="section-title reveal">En persona, Glamping do Mar <em>va un paso por delante</em></h2>
+    <p class="personal reveal">Hace un par de meses estuve en una boda en vuestra finca y pude hablar con vuestro equipo. Me fui con una idea clara: el sitio, en persona, transmite bastante más de lo que se ve hoy online.</p>
+    <p class="personal reveal">Y no es porque partáis de cero. Partís de una posición que muy pocos alojamientos en Galicia tienen:</p>
+    <div class="kpis">
+      <div class="kpi reveal"><strong>31.600</strong><span>seguidores en Instagram</span></div>
+      <div class="kpi reveal"><strong>4,9</strong><span>en Google, con más de 300 reseñas</span></div>
+      <div class="kpi reveal"><strong>+100.000</strong><span>visualizaciones en varios de vuestros reels</span></div>
+    </div>
+    <p class="kpi-note reveal">Datos públicos de vuestro perfil y de Google, diciembre de 2026.</p>
+  </div>
+</section>
+
+<!-- ============ DIAGNÓSTICO ============ -->
+<section id="diagnostico">
+  <div class="wrap">
+    <span class="eyebrow reveal">El diagnóstico</span>
+    <h2 class="section-title reveal">Lo que falta no es alcance. Es que ese alcance <em>trabaje para vosotros</em></h2>
+    <p class="section-intro reveal">Después de revisar vuestra web, vuestro Instagram y cómo aparecéis en los portales, veo tres cosas que hoy os hacen perder reservas directas:</p>
+
+    <div class="problems">
+      <div class="problem reveal">
+        <div class="problem-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <span class="problem-kicker">Alcance prestado</span>
+        <h3>Vuestros vídeos con más alcance los firman otros</h3>
+        <p>Varias de las piezas con más visualizaciones son colaboraciones con creadores. Funcionan, pero el encuadre, el tono y el mensaje cambian en cada una, y vuestras piezas propias suelen quedarse muy por debajo.</p>
+      </div>
+      <div class="problem reveal">
+        <div class="problem-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M2 3l20 14"/></svg>
+        </div>
+        <span class="problem-kicker">La web</span>
+        <h3>Quien llega desde un reel no encuentra la misma historia</h3>
+        <p>La web no tiene vídeo, y secciones como Experiencias o el blog están todavía sin contenido. Es justo el punto en el que alguien decide si reserva directo o vuelve a Booking.</p>
+      </div>
+      <div class="problem reveal">
+        <div class="problem-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2.5"/><path d="M16 2v4M8 2v4M3 10h18M10 14l4 4M14 14l-4 4"/></svg>
+        </div>
+        <span class="problem-kicker">Lo que no se cuenta</span>
+        <h3>La finca hace mucho más de lo que se ve</h3>
+        <p>Bodas, eventos de empresa, showcookings, yoga, masajes, desayunos, el invierno frente al Atlántico. Casi nada de eso tiene hoy una pieza propia que lo venda.</p>
+      </div>
+    </div>
+
+    <div class="bridge reveal">
+      <h3>La solución es un <em>sistema visual propio</em>.</h3>
+      <p>Material vuestro, con una misma mirada, que convierta la atención que ya tenéis en reservas directas durante todo el año.</p>
+      <a href="#ideas" class="btn">Ver qué haría en Glamping do Mar <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRANSFORMACIÓN ============ -->
+<section id="transformacion">
+  <div class="wrap-narrow">
+    <span class="eyebrow reveal">La transformación</span>
+    <h2 class="section-title reveal">De alojamiento <em>a marca</em></h2>
+    <ul class="shift-list">
+      <li class="no reveal">No vendemos fotografías sueltas.</li>
+      <li class="no reveal">No vendemos vuelos de dron.</li>
+      <li class="no reveal">No vendemos cantidades de contenido.</li>
+      <li class="yes reveal">Construimos el <strong>sistema visual</strong> que hace reconocible tu alojamiento en cualquier pantalla donde aparezca.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ MÉTODO ============ -->
+<section id="metodo">
+  <div class="wrap">
+    <span class="eyebrow reveal">El método</span>
+    <h2 class="section-title reveal">Tres fases. Siempre <em>en este orden</em></h2>
+    <p class="section-intro reveal">La cámara es la parte visible, pero nunca es la primera. Antes hay una decisión sobre qué hay que vender, y después una sobre dónde y cuándo tiene que aparecer.</p>
+
+    <div class="formats">
+      <div class="format format-strategy reveal">
+        <span class="format-glare" aria-hidden="true"></span>
+        <div class="format-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg>
+        </div>
+        <span class="format-kicker">Fase 01</span>
+        <h3>Estrategia</h3>
+        <p>Qué hay que vender exactamente. Analizamos el alojamiento, su presencia actual y a quién quieres atraer, y de ahí sale el concepto creativo y el plan de rodaje. Sin este paso, lo que se produce es decoración.</p>
+      </div>
+      <div class="format format-camera reveal">
+        <span class="format-glare" aria-hidden="true"></span>
+        <div class="format-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+        </div>
+        <span class="format-kicker">Fase 02</span>
+        <h3>Producción</h3>
+        <p>Creamos las imágenes y los vídeos que hacen que alguien se pare, se imagine allí y quiera reservar. Una sola persona dirige y ejecuta todo, así que la idea no se diluye entre proveedores.</p>
+      </div>
+      <div class="format format-reel reveal">
+        <span class="format-glare" aria-hidden="true"></span>
+        <div class="format-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 9.5l5 2.5-5 2.5z"/></svg>
+          <span class="reel-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        </div>
+        <span class="format-kicker">Fase 03</span>
+        <h3>Distribución</h3>
+        <p>El material sale versionado y ordenado para cada punto de contacto: web, Booking, Instagram, TikTok, stories y prensa. Con un mapa de uso que dice qué publicar, en qué orden y con qué llamada a la acción.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IDEAS ============ -->
+<section id="ideas">
+  <div class="wrap">
+    <span class="eyebrow reveal">Ideas para Glamping do Mar</span>
+    <h2 class="section-title reveal">Lo que grabaría <em>en vuestra finca</em></h2>
+    <p class="section-intro reveal">Un punto de partida, no un guion cerrado. Lo afinamos juntos en la primera llamada, con vuestra ocupación y vuestras prioridades delante.</p>
+    <div class="benefits-grid ideas-grid">
+      <div class="benefit reveal">
+        <div class="benefit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M10 9.5l5 2.5-5 2.5z"/></svg></div>
+        <div><span class="idea-num">01</span><h3>Una noche en Glamping do Mar</h3><p>Del atardecer sobre las Cíes a la noche en el jacuzzi y el desayuno con el mar delante. El vídeo de cabecera que hoy no tiene vuestra web, en horizontal para la web y en vertical para redes.</p></div>
+      </div>
+      <div class="benefit reveal">
+        <div class="benefit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-6 6-6 9 0s6 6 9 0"/><path d="M12 3v6M9 6h6"/></svg></div>
+        <div><span class="idea-num">02</span><h3>Del faro a la terraza, sin cortes</h3><p>Un recorrido en movimiento continuo que llega desde el mar, pasa por el faro de Silleiro, sigue el camino entre los elipsoides y entra en uno. La forma más rápida de entender dónde estáis.</p></div>
+      </div>
+      <div class="benefit reveal">
+        <div class="benefit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg></div>
+        <div><span class="idea-num">03</span><h3>Un elipsoide, una historia</h3><p>Ourizo, Percebe, Rodaballo, Centola, Mexilón: cada uno con su pieza y sus fotos, para que quien reserva sepa cuál quiere y por qué, y no solo cuál está libre.</p></div>
+      </div>
+      <div class="benefit reveal">
+        <div class="benefit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 16.6A5 5 0 0 0 18 7h-1.3A8 8 0 1 0 4 15.3"/><path d="M8 19v2M12 20v2M16 19v2"/></svg></div>
+        <div><span class="idea-num">04</span><h3>Invierno frente al Atlántico</h3><p>El temporal visto desde la cama, el jacuzzi con niebla, el bono regalo. Contenido para vender noviembre, enero y febrero, no solo agosto.</p></div>
+      </div>
+      <div class="benefit reveal">
+        <div class="benefit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z"/></svg></div>
+        <div><span class="idea-num">05</span><h3>La finca como espacio de eventos</h3><p>Bodas, empresas, showcookings, yoga. Un vídeo y una galería para vender el espacio a quien organiza un evento, no solo a quien busca dónde dormir.</p></div>
+      </div>
+      <div class="benefit reveal">
+        <div class="benefit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12l18-9-6 18-3.5-7z"/></svg></div>
+        <div><span class="idea-num">06</span><h3>Todo termina en vuestra web</h3><p>Cada pieza con su llamada a la reserva directa o al bono regalo, y el material ordenado para que la web, Booking y redes cuenten lo mismo.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CASOS ============ -->
+<section id="trabajo">
+  <div class="wrap">
+    <span class="eyebrow reveal">Casos</span>
+    <h2 class="section-title reveal">Lo que pasa cuando el contenido <em>está a la altura</em></h2>
+    <p class="section-intro reveal">Otros alojamientos con los que he trabajado. Cada proyecto se plantea desde un objetivo concreto y se mide por lo que devuelve, no por cuántos archivos entrega.</p>
+
+    <div class="projects">
+      <div class="project reveal">
+        <div class="project-video">
+          <iframe src="https://player.vimeo.com/video/1210437296?autoplay=1&loop=1&muted=1&background=1&title=0&byline=0&portrait=0" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Reel — Cabanas Ribeira Sacra"></iframe>
+        </div>
+        <div class="project-meta">
+          <div class="project-client">Cabanas Ribeira Sacra</div>
+          <div class="project-title">Producción integral · foto y vídeo</div>
+          <div class="project-metrics">
+            <div class="project-metric"><strong>+800.000</strong><span>visualizaciones</span></div>
+            <div class="project-metric"><strong>+5.000</strong><span>seguidores nuevos</span></div>
+          </div>
+          <p class="project-desc">En solo <strong>3 publicaciones</strong>. Un alojamiento que pasó de ser uno más a tener comunidad propia, con material para web, portales y redes.</p>
+        </div>
+      </div>
+      <div class="project reveal">
+        <div class="project-video">
+          <iframe src="https://player.vimeo.com/video/1210443257?autoplay=1&loop=1&muted=1&background=1&title=0&byline=0&portrait=0" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Reel — Villa Boutique 1880"></iframe>
+        </div>
+        <div class="project-meta">
+          <div class="project-client">Villa Boutique 1880</div>
+          <div class="project-title">Pieza hero para reposicionamiento</div>
+          <div class="project-metrics">
+            <div class="project-metric"><strong>+1.000</strong><span>compartidos</span></div>
+            <div class="project-metric"><strong>+450</strong><span>guardados</span></div>
+          </div>
+          <p class="project-desc">Con una <strong>sola pieza</strong> para un hotel boutique de gama alta. Una pieza que se compartió cientos de veces y puso el hotel delante de público nuevo.</p>
+        </div>
+      </div>
+      <div class="project reveal">
+        <div class="project-video">
+          <iframe src="https://player.vimeo.com/video/1229904976?autoplay=1&loop=1&muted=1&background=1&title=0&byline=0&portrait=0" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Reel inaugural — 604 Suites"></iframe>
+        </div>
+        <div class="project-meta">
+          <div class="project-client">604 Suites</div>
+          <div class="project-title">Reel inaugural · lanzamiento</div>
+          <div class="project-metrics">
+            <div class="project-metric"><strong>25.000</strong><span>visualizaciones</span></div>
+            <div class="project-metric"><strong>+500</strong><span>seguidores nuevos</span></div>
+          </div>
+          <p class="project-desc">Con el <strong>reel inaugural</strong> del alojamiento: la primera pieza con la que 604 Suites se presentó en redes.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-head reveal">
+      <div>
+        <h3>Muestras de reportaje fotográfico</h3>
+        <p>Fotografía de interior, exterior y detalle para alojamientos y espacios.</p>
+      </div>
+      <span class="gallery-hint">Clic para ampliar</span>
+    </div>
+    <div class="photo-gallery" id="photoGallery">
+      <button class="photo-slot reveal" type="button" aria-label="Ampliar fotografía 1"></button>
+      <button class="photo-slot reveal" type="button" aria-label="Ampliar fotografía 2"></button>
+      <button class="photo-slot reveal" type="button" aria-label="Ampliar fotografía 3"></button>
+      <button class="photo-slot reveal" type="button" aria-label="Ampliar fotografía 4"></button>
+      <button class="photo-slot reveal" type="button" aria-label="Ampliar fotografía 5"></button>
+      <button class="photo-slot reveal" type="button" aria-label="Ampliar fotografía 6"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIO ============ -->
+<section>
+  <div class="wrap-narrow">
+    <div class="quote-block reveal">
+      <span class="quote-stars" role="img" aria-label="Valoración de 5 sobre 5 estrellas">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+      </span>
+      <blockquote>
+        <p>Un placer tener a Io trabajando en nuestras cabañas. Unos vídeos preciosos. Por supuesto, nos volveremos a ver.</p>
+        <footer class="quote-author">
+          <strong>Miguel Álvarez</strong>
+          <span>Propietario · Cabanas Ribeira Sacra</span>
+        </footer>
+      </blockquote>
+    </div>
+    <div class="quote-block reveal">
+      <span class="quote-stars" role="img" aria-label="Valoración de 5 sobre 5 estrellas">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+      </span>
+      <blockquote>
+        <p>Justo lo que necesitaba para mi alojamiento 🙌</p>
+        <footer class="quote-author">
+          <strong>Xoel</strong>
+          <span>Propietario · 604 Suites</span>
+        </footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FORMAS DE TRABAJAR ============ -->
+<section class="offer" id="programas">
+  <div class="wrap">
+    <span class="eyebrow reveal">La propuesta</span>
+    <h2 class="section-title reveal">Primero, una base propia. Después, <em>mantenerla viva todo el año</em></h2>
+    <p class="section-intro reveal">Para Glamping do Mar recomiendo empezar por <strong>Campaign</strong>: varios elipsoides, la finca, los eventos y una web sin vídeo piden más que una sesión corta. <strong>Signature</strong> es la opción si preferís empezar más pequeño. <strong>Seasons</strong> llega después, para tener contenido nuevo en cada estación.</p>
+
+    <div class="programs programs-2">
+      <div class="program featured reveal">
+        <div class="program-badge">Mi recomendación</div>
+        <div class="program-step">Para Glamping do Mar</div>
+        <div class="program-name">Kulmen Campaign</div>
+        <p class="program-for">Una jornada completa en la finca para cubrirlo todo de una vez: el vídeo principal para la web, una pieza por elipsoide y material para vender los eventos.</p>
+        <div class="program-price-row"><span class="program-price">1.190 €</span><span class="program-price-note">+ IVA</span></div>
+        <h4>Todo lo de Signature, y además</h4>
+        <ul class="includes">
+          <li>Dirección creativa de una campaña completa</li>
+          <li>Jornada completa de rodaje</li>
+          <li><strong>55-70 fotografías</strong> en lugar de 35-40</li>
+          <li><strong>6 reels</strong> en lugar de 4</li>
+          <li><strong>1 vídeo principal</strong> para tu web y tu publicidad</li>
+          <li>Versiones de cada pieza para cada canal, anuncios incluidos</li>
+          <li>Plan de campaña junto al Mapa de Contenido</li>
+        </ul>
+        <p class="program-result"><span>El resultado</span>Una imagen propia y coherente en la web, los portales y las redes, con material para toda la temporada.</p>
+        <a class="btn program-cta" data-wa data-wa-msg="Hola Io, somos Glamping do Mar y nos interesa Kulmen Campaign. ¿Cuándo podemos hablar?" href="#">Quiero la campaña</a>
+      </div>
+      <div class="program reveal">
+        <div class="program-step">Si preferís empezar más pequeño</div>
+        <div class="program-name">Kulmen Signature</div>
+        <p class="program-for">Una sesión de hasta 5 horas centrada en los elipsoides y las vistas: fotos nuevas para la web y los portales, y una primera serie de reels propios.</p>
+        <div class="program-price-row"><span class="program-price">790 €</span><span class="program-price-note">+ IVA · pago único</span></div>
+        <h4>Qué recibes</h4>
+        <ul class="includes">
+          <li>Estudio del alojamiento y concepto creativo antes de rodar</li>
+          <li>Una sesión de rodaje de hasta 5 horas en tu alojamiento</li>
+          <li><strong>35-40 fotografías</strong> listas para web y portales</li>
+          <li><strong>4 reels</strong></li>
+          <li>Mapa de Contenido: qué publicar, en qué orden y con qué mensaje</li>
+          <li>Derechos de uso comercial</li>
+        </ul>
+        <p class="program-result"><span>El resultado</span>Una base visual coherente para publicar con criterio durante meses.</p>
+        <a class="btn program-cta ghost" data-wa data-wa-msg="Hola Io, somos Glamping do Mar y nos interesa Kulmen Signature. ¿Cuándo podemos hablar?" href="#">Quiero esta base <span class="arrow">→</span></a>
+      </div>
+
+    </div>
+
+    <div class="upgrade-note reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>
+      <p><strong>¿Por qué Campaign y no Signature?</strong>Con cinco horas da para los elipsoides y las vistas, pero no para la finca, los eventos y el vídeo principal de la web. Si en la llamada vemos que Signature os llega de sobra, os lo diré.</p>
+    </div>
+
+    <div class="seasons reveal">
+      <div class="seasons-head">
+        <div>
+          <span class="seasons-order"><b>Después</b> de la primera producción · no antes</span>
+          <div class="seasons-name">Kulmen Seasons</div>
+          <p class="seasons-tagline">Para tener contenido nuevo en cada estación y no depender solo de las colaboraciones para publicar.</p>
+        </div>
+        <div class="seasons-price">
+          <strong>450 €</strong>
+          <span>+ IVA / mes · mínimo 6 meses</span>
+        </div>
+      </div>
+
+      <div class="seasons-cols">
+        <div class="seasons-col">
+          <h4>Qué recibes cada trimestre</h4>
+          <ul>
+            <li>Una sesión de rodaje de temporada de hasta 5 horas</li>
+            <li><strong>30 fotografías</strong></li>
+            <li><strong>6 reels</strong> y clips para stories</li>
+            <li>Contenido ligado a la temporada, vuestras experiencias y vuestras ofertas</li>
+            <li>Plan del trimestre, con el mensaje de cada pieza</li>
+            <li>Revisión de resultados: qué repetir y qué cambiar</li>
+          </ul>
+        </div>
+        <div class="seasons-col">
+          <h4>Una producción por estación</h4>
+          <div class="seasons-calendar">
+            <div class="season-card"><div class="season-when">Enero</div><p class="season-what">Temporales, jacuzzi, bono regalo.</p></div>
+            <div class="season-card"><div class="season-when">Marzo · Abril</div><p class="season-what">Hortensias, Semana Santa, primeras escapadas.</p></div>
+            <div class="season-card"><div class="season-when">Junio</div><p class="season-what">Cíes, playa, atardeceres largos.</p></div>
+            <div class="season-card"><div class="season-when">Sept · Octubre</div><p class="season-what">Bodas, eventos, otoño en la costa.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="seasons-foot">
+        <p class="seasons-note">450 € + IVA al mes, o 1.350 € por trimestre. Cada producción se agenda con vosotros dentro de su trimestre, ajustada a vuestra ocupación real.</p>
+        <a class="btn" data-wa data-wa-msg="Hola Io, somos Glamping do Mar y queremos entender cómo funcionaría Kulmen Seasons a lo largo del año." href="#">Hablemos del año completo <span class="arrow">→</span></a>
+      </div>
+    </div>
+
+    <div class="bespoke reveal">
+      <p><strong>¿Queréis algo distinto?</strong> Por ejemplo, solo la parte de eventos o un vídeo para una fecha concreta: lo preparamos a medida, con presupuesto propio.</p>
+      <a data-wa data-wa-msg="Hola Io, somos Glamping do Mar y nos gustaría valorar un proyecto a medida." href="#">Cuéntame el caso →</a>
+    </div>
+
+    <div class="assurance">
+      <div class="assurance-item reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        <span><strong>Pago en dos partes</strong>50 % al confirmar fecha, 50 % contra entrega.</span>
+      </div>
+      <div class="assurance-item reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 16.6A5 5 0 0 0 18 7h-1.3A8 8 0 1 0 4 15.3"/><path d="M8 19v2M12 20v2M16 19v2"/></svg>
+        <span><strong>¿Llueve el día del rodaje?</strong>Reprogramamos sin coste. Nunca contenido tibio.</span>
+      </div>
+      <div class="assurance-item reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        <span><strong>Derechos completos</strong>Uso perpetuo en web, redes, portales y prensa.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PILARES ============ -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow reveal">Los cuatro pilares</span>
+    <h2 class="section-title reveal">Qué cambia cuando existe un <em>sistema visual</em></h2>
+    <div class="benefits-grid" style="margin-top: 44px;">
+      <div class="benefit reveal">
+        <div class="benefit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4l2-7 4 14 3-9 2 4h5"/></svg></div>
+        <div><h3>Llegas a público nuevo</h3><p>Piezas que se comparten y se guardan, y que entran en feeds de personas que hoy ni saben que existes.</p></div>
+      </div>
+      <div class="benefit reveal">
+        <div class="benefit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12l18-9-6 18-3.5-7z"/></svg></div>
+        <div><h3>Empujas la reserva directa</h3><p>Material pensado para que la decisión se cierre en tu web y no siempre en el portal de turno. El objetivo es depender menos de intermediarios.</p></div>
+      </div>
+      <div class="benefit reveal">
+        <div class="benefit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M6 6c3 2 9 2 12 0M6 18c3-2 9-2 12 0"/></svg></div>
+        <div><h3>Estás presente todo el año</h3><p>Material estacional para que octubre, enero y marzo también tengan algo que contar, no solo julio y agosto.</p></div>
+      </div>
+      <div class="benefit reveal">
+        <div class="benefit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M9 3l3 6 3-6"/></svg></div>
+        <div><h3>Dejas de parecer uno más</h3><p>Cuando lo que se ve está a la altura de lo que hay, el cliente deja de compararos por precio y empieza a compararos con muy pocos.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESO ============ -->
+<section>
+  <div class="wrap-narrow">
+    <span class="eyebrow reveal">El proceso</span>
+    <h2 class="section-title reveal">Cómo trabajamos, <em>paso a paso</em></h2>
+    <p class="section-intro reveal">Tú te ocupas de tu alojamiento. Del resto nos encargamos nosotros.</p>
+    <div class="steps" id="steps">
+      <div class="steps-fill" id="stepsFill" aria-hidden="true"></div>
+      <div class="step reveal"><div class="step-num">01</div><div class="step-body"><h3>Diagnóstico</h3><p>15 minutos para ver el alojamiento, lo que ya publicas y a quién quieres atraer.</p></div></div>
+      <div class="step reveal"><div class="step-num">02</div><div class="step-body"><h3>Concepto y plan</h3><p>Qué hay que vender, con qué piezas y en qué orden. De ahí sale el guion visual.</p></div></div>
+      <div class="step reveal"><div class="step-num">03</div><div class="step-body"><h3>Producción</h3><p>Un día en tu alojamiento, todo planificado de antemano. Tú no tienes que preparar nada más.</p></div></div>
+      <div class="step reveal"><div class="step-num">04</div><div class="step-body"><h3>Material listo para publicar</h3><p>Cada pieza preparada para el sitio donde va a vivir: tu web, los portales y tus redes.</p></div></div>
+      <div class="step reveal"><div class="step-num">05</div><div class="step-body"><h3>Plan para captar clientes</h3><p>Te entrego el material con el plan de qué publicar, cuándo y cómo convertir esa atención en reservas.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUIÉN SOY ============ -->
+<section id="quien">
+  <div class="wrap">
+    <span class="eyebrow reveal">Quién está detrás</span>
+    <h2 class="section-title reveal">Io · <em>Kulmen Visuals</em></h2>
+    <p class="section-intro reveal">Dirección creativa al servicio de un objetivo comercial.</p>
+    <div class="about-grid" style="margin-top: 44px;">
+      <div class="about-portrait-wrap reveal">
+        <div class="about-portrait" id="aboutPortrait">
+          <span class="portrait-caption">Io · Kulmen Visuals</span>
+        </div>
+      </div>
+      <div class="about-body reveal">
+        <p>Soy <strong>directora creativa</strong> especializada en contenido para alojamientos, turismo y hospitality en Galicia. Dirijo y ejecuto cada proyecto bajo mi marca, Kulmen Visuals, con base en Pontevedra.</p>
+        <p>Antes de especializarme en espacios, pasé años en agencias y productoras, viendo de cerca qué contenido mueve una decisión de compra y qué contenido solo ocupa espacio en el feed. Esa mirada es la que aplico hoy a cada proyecto: <strong>no grabo para que quede bonito, grabo para que venda</strong>. Todo bajo un mismo criterio, sin equipos externos ni subcontratación, para que la idea no se diluya por el camino.</p>
+        <p class="about-statement">El contenido no es un adorno: <strong>es lo que decide si alguien se queda mirando o pasa al siguiente</strong>.</p>
+        <div class="credentials">
+          <div class="credential reveal"><div class="credential-label">Especialidad</div><div class="credential-value">Turismo, hospitality y alojamientos premium</div></div>
+          <div class="credential reveal"><div class="credential-label">Experiencia</div><div class="credential-value">Productoras de cine y agencias de marketing</div></div>
+          <div class="credential reveal"><div class="credential-label">Enfoque</div><div class="credential-value">Contenido que se mide en clientes, no en archivos</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <div class="wrap-narrow">
+    <span class="eyebrow reveal">Preguntas frecuentes</span>
+    <h2 class="section-title reveal">Todo lo demás, <em>resuelto</em></h2>
+    <div class="faq-list reveal" style="margin-top: 44px;">
+      <details class="faq-item">
+        <summary>¿Por qué no hay un pack básico más barato?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a">Porque un pack barato entrega archivos, no resultados. Signature está dimensionado para salir de la producción con una base visual completa y un plan de uso; por debajo de eso, el material se queda a medias y acaba sin publicarse. Prefiero decirlo antes que vender algo que no va a mover nada.</div>
+      </details>
+      <details class="faq-item">
+        <summary>¿Sale modelo en las fotos y vídeos?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a">Solo si el concepto lo pide, y se presupuesta aparte. A veces funciona una pareja, otras una familia, otras el personal real del alojamiento, y muchas veces lo mejor es que no aparezca nadie. Lo mismo con estilismo, maquillaje y props: son decisiones creativas con coste variable, así que se tratan como opcionales en lugar de meterlas de serie.</div>
+      </details>
+      <details class="faq-item">
+        <summary>¿Qué es el Mapa de Contenido?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a">Un documento que va con la entrega y que evita que el material se quede en una carpeta: cómo usar cada pieza, en qué orden publicarlas, qué llamada a la acción poner en cada una y recomendaciones sobre tu perfil y tu web.</div>
+      </details>
+      <details class="faq-item">
+        <summary>¿Cuándo tiene sentido pasar a Seasons?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a">Después de la primera producción, nunca antes. Cuando ya existe la base y has visto qué material funciona, mantenerla viva con una producción por estación es lo que evita volver a empezar de cero cada año. Si tras Signature no lo ves claro, no pasa nada: se queda ahí.</div>
+      </details>
+      <details class="faq-item">
+        <summary>¿Tenemos que cerrar elipsoides durante el rodaje?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a">No hace falta cerrar la finca. Lo planificamos con vuestra ocupación: lo ideal es un día con uno o dos elipsoides libres para grabar dentro, y los exteriores se hacen sin molestar a los huéspedes.</div>
+      </details>
+      <details class="faq-item">
+        <summary>¿Grabas también con dron?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a">Sí, en foto y en vídeo, y los permisos de vuelo los gestiono yo. Por eso la fecha de rodaje se fija con algo de antelación.</div>
+      </details>
+      <details class="faq-item">
+        <summary>¿Y si el día de rodaje llueve?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a">Reprogramamos sin coste. Prefiero reagendar antes que entregar contenido tibio.</div>
+      </details>
+      <details class="faq-item">
+        <summary>¿Los precios incluyen IVA?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a">No, todos los precios llevan 21 % de IVA aparte.</div>
+      </details>
+      <details class="faq-item">
+        <summary>¿Cómo son los pagos?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a">50 % al confirmar la fecha y 50 % contra entrega. En Seasons, mensualidades de 450 € + IVA a mes vencido, con un compromiso mínimo de seis meses.</div>
+      </details>
+      <details class="faq-item">
+        <summary>¿A quién pertenece el material?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a">Tienes derechos de uso comercial completos y perpetuos para tus plataformas: web, redes, portales y prensa. Yo conservo derechos de portfolio.</div>
+      </details>
+      <details class="faq-item">
+        <summary>¿Cuánto tarda la entrega?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a">10 días laborables desde el rodaje, Mapa de Contenido incluido.</div>
+      </details>
+      <details class="faq-item">
+        <summary>¿Hasta dónde te desplazas?<span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a">Base en Pontevedra, con kilometraje incluido para toda Galicia y Asturias occidental. Fuera de ahí se puede hacer igualmente: solo hay que presupuestar el desplazamiento aparte.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL — GOLDEN HOUR ============ -->
+<section class="cta-final">
+  <div class="wrap">
+    <span class="cta-eyebrow reveal">El siguiente paso</span>
+    <h2 class="reveal">Glamping do Mar ya es <span class="blanco">especial</span>. Hagamos que online también lo parezca.</h2>
+    <p class="cta-sub reveal">Una llamada de 15 minutos, o un café en la finca, para repasar estas ideas y ver qué encaja con vuestra temporada. Sin compromiso.</p>
+    <div class="hero-actions reveal">
+      <a class="btn btn-negro" data-wa data-wa-msg="Hola Io, somos Glamping do Mar y nos gustaría dar el siguiente paso." href="#">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.8-4.3-.1-.2-1.2-1.5-1.2-2.9s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.3-.1.6.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .2 0 .7-.3 1.3z"/></svg>
+        Hablemos por WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand">
+      <img src="../logos/KV__logotipo blanco.png" alt="Kulmen Visuals">
+      <span>· Pontevedra, Galicia</span>
+    </div>
+    <div><a href="mailto:hola@kulmenvisuals.com">hola@kulmenvisuals.com</a></div>
+    <div class="footer-right">
+      <span class="footer-tc">© 2026 KULMEN VISUALS</span>
+      <a class="footer-ig" href="https://www.instagram.com/kulmenvisuals/" target="_blank" rel="noopener" aria-label="Instagram de Kulmen Visuals">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ FAB ============ -->
+<a class="fab" id="fab" data-wa data-wa-msg="Hola Io, somos Glamping do Mar. Hemos visto la propuesta y nos gustaría hablar contigo." href="#" aria-label="Abrir conversación de WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.8-4.3-.1-.2-1.2-1.5-1.2-2.9s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.3-.1.6.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .2 0 .7-.3 1.3z"/></svg>
+  <span class="fab-label">¿Hablamos?</span>
+</a>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de fotografías">
+  <button class="lb-close" id="lbClose" aria-label="Cerrar">✕</button>
+  <button class="lb-prev" id="lbPrev" aria-label="Anterior">‹</button>
+  <img id="lbImg" src="" alt="Fotografía ampliada">
+  <button class="lb-next" id="lbNext" aria-label="Siguiente">›</button>
+</div>
+
+<script id="image-manifest" type="application/json">
+{
+  "portrait": "../img/io-color.jpg",
+  "gallery": [
+    "../img/image-2.jpg",
+    "../img/image-1.jpg",
+    "../img/image-4.jpg",
+    "../img/image-3.jpg",
+    "../img/image-6.jpg",
+    "../img/image-5.jpg"
+  ]
+}
+</script>
+<script>
+  // ---- Config: número de WhatsApp centralizado (cambiar aquí una sola vez) ----
+  const WA_NUMBER = '34652405654';
+
+  document.querySelectorAll('[data-wa]').forEach((el) => {
+    const msg = el.getAttribute('data-wa-msg') || 'Hola Io, somos Glamping do Mar y nos gustaría hablar contigo.';
+    el.href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+    el.target = '_blank';
+    el.rel = 'noopener';
+  });
+
+  // ---- Reveal on scroll con stagger por grupo ----
+  const groups = new Map();
+  document.querySelectorAll('.reveal').forEach((item) => {
+    const parent = item.parentElement;
+    if (!groups.has(parent)) groups.set(parent, 0);
+    const index = groups.get(parent);
+    item.style.transitionDelay = `${Math.min(index * 90, 450)}ms`;
+    groups.set(parent, index + 1);
+  });
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach((item) => observer.observe(item));
+
+  // ---- Topbar: estado al hacer scroll + línea de progreso + FAB ----
+  const topbar = document.getElementById('topbar');
+  const progress = document.getElementById('progress');
+  const fab = document.getElementById('fab');
+
+  // ---- Timeline del proceso: la línea se dibuja según el scroll ----
+  const stepsEl = document.getElementById('steps');
+  const stepsFill = document.getElementById('stepsFill');
+  const stepEls = stepsEl ? Array.from(stepsEl.querySelectorAll('.step')) : [];
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function updateTimeline() {
+    if (!stepsEl || !stepsFill) return;
+    const trackTop = 30;                       // coincide con top del track
+    const rect = stepsEl.getBoundingClientRect();
+    const trackHeight = rect.height - 60;      // top:30 + bottom:30
+    if (reduceMotion) {
+      stepsFill.style.height = trackHeight + 'px';
+      stepEls.forEach((s) => s.classList.add('active'));
+      return;
+    }
+    const playhead = window.innerHeight * 0.62; // punto de lectura en el viewport
+    const fillPx = Math.max(0, Math.min(trackHeight, (playhead - rect.top) - trackTop));
+    stepsFill.style.height = fillPx + 'px';
+    stepsFill.classList.toggle('on', fillPx > 0 && fillPx < trackHeight);
+    stepEls.forEach((step) => {
+      const num = step.querySelector('.step-num');
+      const nr = num.getBoundingClientRect();
+      const numCenter = (nr.top + nr.height / 2) - rect.top;
+      step.classList.toggle('active', numCenter <= trackTop + fillPx + 4);
+    });
+  }
+
+  function onScroll() {
+    const y = window.scrollY;
+    topbar.classList.toggle('scrolled', y > 30);
+    const total = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = `${total > 0 ? (y / total) * 100 : 0}%`;
+    fab.classList.toggle('show', y > window.innerHeight * 0.7);
+    updateTimeline();
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', updateTimeline, { passive: true });
+  onScroll();
+
+  // ---- Vídeo de fondo del hero (con poster local mientras carga) ----
+  const heroVideo = document.getElementById('heroVideo');
+  if (heroVideo) {
+    const iframe = document.createElement('iframe');
+    iframe.src = 'https://player.vimeo.com/video/1210163004?background=1&autoplay=1&loop=1&muted=1&title=0&byline=0&portrait=0&playsinline=1';
+    iframe.title = 'Vídeo de fondo';
+    iframe.allow = 'autoplay; fullscreen; picture-in-picture';
+    iframe.addEventListener('load', () => iframe.classList.add('loaded'));
+    heroVideo.appendChild(iframe);
+  }
+
+  // ---- Galería + retrato desde el manifiesto ----
+  const slots = Array.from(document.querySelectorAll('#photoGallery .photo-slot'));
+  const portrait = document.getElementById('aboutPortrait');
+  const manifestScript = document.getElementById('image-manifest');
+  let galleryImages = [];
+
+  try {
+    const manifest = JSON.parse(manifestScript.textContent || '{}');
+    if (portrait && manifest.portrait) {
+      portrait.style.backgroundImage = `url('${manifest.portrait}')`;
+    }
+    galleryImages = Array.isArray(manifest.gallery) ? manifest.gallery.filter(Boolean) : [];
+  } catch (error) {
+    console.warn('No se pudo leer el manifiesto de imágenes:', error);
+  }
+
+  slots.forEach((slot, index) => {
+    const src = galleryImages[index];
+    if (!src) { slot.style.display = 'none'; return; }
+    const img = document.createElement('img');
+    img.src = src;
+    img.alt = `Muestra de reportaje fotográfico ${index + 1}`;
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    slot.appendChild(img);
+    slot.addEventListener('click', () => openLightbox(index));
+  });
+
+  // ---- Lightbox ----
+  const lightbox = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lbImg');
+  let lbIndex = 0;
+
+  function openLightbox(index) {
+    lbIndex = index;
+    lbImg.src = galleryImages[lbIndex];
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    lightbox.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function stepLightbox(direction) {
+    lbIndex = (lbIndex + direction + galleryImages.length) % galleryImages.length;
+    lbImg.src = galleryImages[lbIndex];
+  }
+
+  document.getElementById('lbClose').addEventListener('click', closeLightbox);
+  document.getElementById('lbPrev').addEventListener('click', (e) => { e.stopPropagation(); stepLightbox(-1); });
+  document.getElementById('lbNext').addEventListener('click', (e) => { e.stopPropagation(); stepLightbox(1); });
+  lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', (e) => {
+    if (!lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') stepLightbox(-1);
+    if (e.key === 'ArrowRight') stepLightbox(1);
+  });
+
+  // ---- FAQ: cerrar los demás al abrir uno ----
+  document.querySelectorAll('.faq-item').forEach((item) => {
+    item.addEventListener('toggle', () => {
+      if (item.open) {
+        document.querySelectorAll('.faq-item[open]').forEach((other) => {
+          if (other !== item) other.open = false;
+        });
+      }
+    });
+  });
+
+  // ---- Formatos: inclinación 3D y brillo siguiendo el cursor ----
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!prefersReducedMotion && window.matchMedia('(hover: hover)').matches) {
+    document.querySelectorAll('.format').forEach((card) => {
+      const glare = card.querySelector('.format-glare');
+      card.addEventListener('pointermove', (e) => {
+        const r = card.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width;
+        const y = (e.clientY - r.top) / r.height;
+        const rotateX = (0.5 - y) * 8;
+        const rotateY = (x - 0.5) * 10;
+        card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px)`;
+        if (glare) glare.style.background = `radial-gradient(circle at ${x * 100}% ${y * 100}%, rgba(245,151,21,.14), transparent 62%)`;
+      });
+      card.addEventListener('pointerleave', () => {
+        card.style.transform = '';
+        if (glare) glare.style.background = '';
+      });
+    });
+  }
+</script>
+</body>
+</html>
