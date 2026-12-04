@@ -822,6 +822,50 @@
     .seasons-foot .btn { width: 100%; }
     .bespoke { flex-direction: column; align-items: flex-start; }
   }
+  /* ---- Caso destacado ---- */
+  .featured-case { border: 1px solid rgba(245,151,21,.28); border-radius: var(--r-lg); background: linear-gradient(180deg, rgba(245,151,21,.06), rgba(245,151,21,0) 60%), var(--carbon); padding: 40px; margin-bottom: 64px; display: grid; grid-template-columns: 300px minmax(0,1fr); gap: 44px; align-items: start; }
+  .fc-video { position: relative; aspect-ratio: 9/16; border-radius: var(--r-md); overflow: hidden; border: 1px solid var(--linea-fuerte); background: #000; }
+  .fc-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .fc-kicker { font-family: var(--mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--ambar); }
+  .fc-client { font-size: 1.5rem; font-weight: 600; color: var(--hueso); letter-spacing: -.02em; margin: 8px 0 4px; }
+  .fc-sub { font-size: .95rem; color: var(--niebla); font-weight: 300; margin-bottom: 26px; }
+  .fc-hero { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+  .fc-hero strong { font-size: clamp(3rem, 7vw, 4.6rem); font-weight: 700; letter-spacing: -.04em; color: var(--ambar); line-height: .95; }
+  .fc-hero span { font-size: 1.15rem; color: var(--hueso); font-weight: 500; line-height: 1.3; }
+  .fc-split { margin: 22px 0 8px; }
+  .fc-split-bar { display: flex; gap: 2px; height: 14px; border-radius: 4px; overflow: hidden; }
+  .fc-split-bar i { display: block; height: 100%; }
+  .fc-split-bar .before { background: #3f3f46; }
+  .fc-split-bar .after { background: var(--ambar); }
+  .fc-split-legend { display: flex; justify-content: space-between; gap: 12px; font-size: .82rem; color: var(--niebla); margin-top: 8px; }
+  .fc-split-legend b { color: var(--hueso); font-weight: 600; }
+  .fc-split-legend .dot { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 6px; vertical-align: 0; }
+  .fc-stats { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 12px; margin: 26px 0 30px; }
+  .fc-stat { border: 1px solid var(--linea); border-radius: 12px; padding: 14px 16px; background: rgba(0,0,0,.25); }
+  .fc-stat strong { display: block; font-size: 1.5rem; font-weight: 700; color: var(--hueso); letter-spacing: -.02em; line-height: 1.05; }
+  .fc-stat span { display: block; font-family: var(--mono); font-size: 9px; letter-spacing: .06em; text-transform: uppercase; color: var(--niebla-2); margin-top: 6px; line-height: 1.4; }
+  .fc-chart-title { font-size: .95rem; color: var(--hueso); font-weight: 600; margin-bottom: 2px; }
+  .fc-chart-note { font-size: .8rem; color: var(--niebla-2); margin-bottom: 14px; }
+  .bars { position: relative; display: flex; align-items: flex-end; gap: 2px; height: 250px; padding-top: 30px; border-bottom: 1px solid var(--linea-fuerte); }
+  .bar-col { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; position: relative; }
+  .bar { all: unset; cursor: default; position: relative; width: 62%; max-width: 30px; height: var(--h); background: var(--ambar); border-radius: 4px 4px 0 0; transition: filter .2s var(--ease); }
+  .bar:hover, .bar:focus-visible { filter: brightness(1.18); outline: none; }
+  .bar-val { position: absolute; bottom: calc(100% + 6px); left: 50%; transform: translateX(-50%); font-size: 11px; font-weight: 600; color: var(--hueso); white-space: nowrap; }
+  .bar::after { content: attr(data-tip); position: absolute; bottom: calc(100% + 26px); left: 50%; transform: translateX(-50%); background: var(--hueso); color: var(--negro); font-size: 11px; font-weight: 500; padding: 6px 9px; border-radius: 6px; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .15s; z-index: 3; }
+  .bar:hover::after, .bar:focus-visible::after { opacity: 1; }
+  .bar-col:first-child .bar::after { left: 0; transform: none; }
+  .bar-col:last-child .bar::after { left: auto; right: 0; transform: none; }
+  .bar-x { position: absolute; top: calc(100% + 8px); font-family: var(--mono); font-size: 9px; color: var(--niebla-2); white-space: nowrap; }
+  .fc-gap { display: none; }
+  .fc-foot { margin-top: 18px; font-size: .78rem; color: var(--niebla-2); line-height: 1.6; font-weight: 300; }
+  .fc-table { margin-top: 34px; }
+  .fc-table summary { cursor: pointer; font-size: .82rem; color: var(--ambar); }
+  .fc-table table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: .82rem; }
+  .fc-table th, .fc-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--linea); color: var(--niebla); }
+  .fc-table th { color: var(--hueso); font-weight: 600; }
+  .projects.projects-2 { grid-template-columns: repeat(2, minmax(0,1fr)); max-width: 760px; margin: 0 auto; }
+  @media (max-width: 1020px) { .featured-case { grid-template-columns: 1fr; padding: 28px 22px; } .fc-video { max-width: 260px; } .projects.projects-2 { grid-template-columns: 1fr; } }
+  @media (max-width: 720px) { .fc-split-legend { flex-direction: column; gap: 4px; } .fc-stats { grid-template-columns: 1fr; } .bar-x { font-size: 8px; } .bar-col:nth-child(even) .bar-x { display: none; } .bar-val { font-size: 10px; } }
 </style>
 </head>
 <body>
@@ -973,22 +1017,42 @@
     <span class="eyebrow reveal">Casos</span>
     <h2 class="section-title reveal">Lo que pasa cuando el contenido <em>está a la altura</em></h2>
     <p class="section-intro reveal">Alojamientos turísticos en Galicia y España. Cada proyecto se plantea desde un objetivo concreto y se mide por lo que devuelve, no por cuántos archivos entrega.</p>
-
-    <div class="projects">
-      <div class="project reveal">
-        <div class="project-video">
-          <iframe src="https://player.vimeo.com/video/1210437296?autoplay=1&loop=1&muted=1&background=1&title=0&byline=0&portrait=0" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Reel — Cabanas Ribeira Sacra"></iframe>
-        </div>
-        <div class="project-meta">
-          <div class="project-client">Cabanas Ribeira Sacra</div>
-          <div class="project-title">Producción integral · foto y vídeo</div>
-          <div class="project-metrics">
-            <div class="project-metric"><strong>+800.000</strong><span>visualizaciones</span></div>
-            <div class="project-metric"><strong>+5.000</strong><span>seguidores nuevos</span></div>
-          </div>
-          <p class="project-desc">En solo <strong>3 publicaciones</strong>. Un alojamiento que pasó de ser uno más a tener comunidad propia, con material para web, portales y redes.</p>
-        </div>
+    <div class="featured-case reveal">
+      <div class="fc-video">
+        <iframe src="https://player.vimeo.com/video/1210437296?autoplay=1&loop=1&muted=1&background=1&title=0&byline=0&portrait=0" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Reel — Cabañas Ribeira Sacra"></iframe>
       </div>
+      <div>
+        <span class="fc-kicker">Caso destacado · Reels para redes</span>
+        <div class="fc-client">Cabañas Ribeira Sacra</div>
+        <p class="fc-sub">Cuatro cabañas con jacuzzi frente al Cañón do Sil. Todos sus últimos 10 reels son de Kulmen Visuals.</p>
+
+        <div class="fc-hero"><strong>+15.000</strong><span>seguidores nuevos<br>en 3 meses</span></div>
+        <div class="fc-split" role="img" aria-label="La cuenta tiene hoy 30.300 seguidores; unos 15.000 llegaron en los últimos 3 meses">
+          <div class="fc-split-bar"><i class="before" style="width:49.5%"></i><i class="after" style="width:50.5%"></i></div>
+          <div class="fc-split-legend">
+            <span><i class="dot" style="background:#3f3f46"></i>Antes · unos 15.300</span>
+            <span><i class="dot" style="background:var(--ambar)"></i><b>La mitad de su comunidad llegó en 3 meses</b></span>
+          </div>
+        </div>
+
+        <div class="fc-stats">
+          <div class="fc-stat"><strong>1,75 M</strong><span>visualizaciones en 10 reels</span></div>
+          <div class="fc-stat"><strong>+31.000</strong><span>me gusta</span></div>
+          <div class="fc-stat"><strong>715.000</strong><span>visualizaciones en un solo reel</span></div>
+        </div>
+
+        <div class="fc-chart-title">Visualizaciones por reel</div>
+        <div class="fc-chart-note">Los 10 últimos reels, de junio a noviembre de 2026</div>
+        <div class="bars"><div class="bar-col"><button class="bar" type="button" style="--h:16.4%" aria-label="Reel del 13 jun: 117.000 visualizaciones, 1.246 me gusta" data-tip="13 jun · 117.000 visualizaciones · 1.246 me gusta"></button><span class="bar-x">13 jun</span></div><div class="bar-col"><button class="bar" type="button" style="--h:3.2%" aria-label="Reel del 24 jun: 22.800 visualizaciones, 381 me gusta" data-tip="24 jun · 22.800 visualizaciones · 381 me gusta"></button><span class="bar-x">24 jun</span></div><div class="bar-col"><button class="bar" type="button" style="--h:100.0%" aria-label="Reel del 8 jul: 715.000 visualizaciones, 10.000 me gusta" data-tip="8 jul · 715.000 visualizaciones · 10.000 me gusta"><span class="bar-val">715 mil</span></button><span class="bar-x">8 jul</span></div><div class="bar-col"><button class="bar" type="button" style="--h:2.0%" aria-label="Reel del 24 jul: 14.600 visualizaciones, 241 me gusta" data-tip="24 jul · 14.600 visualizaciones · 241 me gusta"></button><span class="bar-x">24 jul</span></div><div class="bar-col"><button class="bar" type="button" style="--h:69.2%" aria-label="Reel del 29 oct: 495.000 visualizaciones, 10.200 me gusta" data-tip="29 oct · 495.000 visualizaciones · 10.200 me gusta"><span class="bar-val">495 mil</span></button><span class="bar-x">29 oct</span></div><div class="bar-col"><button class="bar" type="button" style="--h:18.3%" aria-label="Reel del 5 nov: 131.000 visualizaciones, 3.435 me gusta" data-tip="5 nov · 131.000 visualizaciones · 3.435 me gusta"></button><span class="bar-x">5 nov</span></div><div class="bar-col"><button class="bar" type="button" style="--h:2.2%" aria-label="Reel del 11 nov: 15.600 visualizaciones, 364 me gusta" data-tip="11 nov · 15.600 visualizaciones · 364 me gusta"></button><span class="bar-x">11 nov</span></div><div class="bar-col"><button class="bar" type="button" style="--h:11.4%" aria-label="Reel del 13 nov: 81.600 visualizaciones, 2.301 me gusta" data-tip="13 nov · 81.600 visualizaciones · 2.301 me gusta"></button><span class="bar-x">13 nov</span></div><div class="bar-col"><button class="bar" type="button" style="--h:2.5%" aria-label="Reel del 19 nov: 17.600 visualizaciones, 405 me gusta" data-tip="19 nov · 17.600 visualizaciones · 405 me gusta"></button><span class="bar-x">19 nov</span></div><div class="bar-col"><button class="bar" type="button" style="--h:20.6%" aria-label="Reel del 25 nov: 147.000 visualizaciones, 2.759 me gusta" data-tip="25 nov · 147.000 visualizaciones · 2.759 me gusta"><span class="bar-val">147 mil</span></button><span class="bar-x">25 nov</span></div></div>
+        <details class="fc-table"><summary>Ver los datos</summary>
+          <table><thead><tr><th>Publicado</th><th>Visualizaciones</th><th>Me gusta</th></tr></thead><tbody><tr><td>13 jun</td><td>117.000</td><td>1.246</td></tr><tr><td>24 jun</td><td>22.800</td><td>381</td></tr><tr><td>8 jul</td><td>715.000</td><td>10.000</td></tr><tr><td>24 jul</td><td>14.600</td><td>241</td></tr><tr><td>29 oct</td><td>495.000</td><td>10.200</td></tr><tr><td>5 nov</td><td>131.000</td><td>3.435</td></tr><tr><td>11 nov</td><td>15.600</td><td>364</td></tr><tr><td>13 nov</td><td>81.600</td><td>2.301</td></tr><tr><td>19 nov</td><td>17.600</td><td>405</td></tr><tr><td>25 nov</td><td>147.000</td><td>2.759</td></tr></tbody></table>
+        </details>
+        <p class="fc-foot">Visualizaciones y me gusta: datos públicos de Instagram a 3 de diciembre de 2026. Seguidores: estadísticas de la cuenta.</p>
+      </div>
+    </div>
+
+
+    <div class="projects projects-2">
       <div class="project reveal">
         <div class="project-video">
           <iframe src="https://player.vimeo.com/video/1210443257?autoplay=1&loop=1&muted=1&background=1&title=0&byline=0&portrait=0" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Reel — Villa Boutique 1880"></iframe>
